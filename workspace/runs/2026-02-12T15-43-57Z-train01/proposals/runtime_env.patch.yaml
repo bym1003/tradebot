@@ -1,0 +1,44 @@
+# runtime.yaml 環境變數整合提案
+
+# ⚠️ 這是 PROPOSAL，不要直接覆蓋 runtime.yaml
+# 套用方式：手動將以下內容合併到 D:/multAgent/runtime.yaml
+
+# --- 新增：.env 整合 ---
+env_file: ".env"
+env_prefix: "MULTAGENT"
+
+# --- 修改：allowed_paths 增加 .env ---
+allowed_paths:
+  - "D:/multAgent/workspace"
+  - "D:/multAgent/skill"
+  - "D:/multAgent/SOUL.md"
+  - "D:/multAgent/AGENT.md"
+  - "D:/multAgent/.env"          # 新增
+
+# --- 新增：API 金鑰引用方式 ---
+# 在 runtime.yaml 中可以用 ${ENV_VAR} 語法引用 .env 的值
+# 範例：
+#   exchange:
+#     api_key: ${BITGET_API_KEY}
+#     secret_key: ${BITGET_SECRET_KEY}
+#     passphrase: ${BITGET_PASSPHRASE}
+#
+#   notifications:
+#     telegram:
+#       bot_token: ${TELEGRAM_BOT_TOKEN}
+#       chat_id: ${TELEGRAM_CHAT_ID}
+#
+#   llm:
+#     provider: "openai"
+#     api_key: ${OPENAI_API_KEY}
+
+# --- 新增：tools.network 建議開啟（交易 bot 需要） ---
+tools:
+  network:
+    enabled: true
+    allowlist:
+      - "api.bitget.com"
+      - "api.openai.com"
+      - "api.anthropic.com"
+      - "generativelanguage.googleapis.com"
+      - "api.telegram.org"

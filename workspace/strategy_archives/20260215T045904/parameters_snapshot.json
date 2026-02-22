@@ -1,0 +1,34 @@
+{
+  "trade_bot_constants": {
+    "SESSION_PRINCIPAL_USD": 1000.0,
+    "FIXED_ORDER_COST_USD": 100.0,
+    "BASE_LEVERAGE": 20,
+    "MAX_OPEN_PER_SYMBOL": 3,
+    "MAX_OPEN_TOTAL": 10,
+    "PROBE_CONFIDENCE_THRESHOLD": 0.65,
+    "PROBE_MARGIN_USD": 25.0,
+    "PROBE_LEVERAGE": 10,
+    "PROBE_SL_PCT": 0.005,
+    "CONVICTION_ROI_THRESHOLD": 0.1,
+    "CONVICTION_MARGIN_USD": 50.0,
+    "CONVICTION_LEVERAGE_FLOOR": 10,
+    "CONTRARIAN_LOOKBACK": 5,
+    "CONTRARIAN_MIN_LOSSES": 3,
+    "CONTRARIAN_LOSS_THRESHOLD": -1.5,
+    "CONTRARIAN_DECAY_CYCLES": 100
+  },
+  "optimizer_state": {
+    "total_trades": 0,
+    "killzone_stats": {},
+    "poi_type_stats": {},
+    "leverage_adjustment": 1.0,
+    "risk_adjustment": 1.0,
+    "confidence_bonus": {},
+    "consecutive_wins": 0,
+    "consecutive_losses": 0,
+    "circuit_breaker_active": false,
+    "circuit_breaker_until": 0,
+    "symbol_stats": {},
+    "trades": []
+  }
+}

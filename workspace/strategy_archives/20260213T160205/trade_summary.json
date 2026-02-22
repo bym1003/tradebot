@@ -1,0 +1,358 @@
+{
+  "total": 41,
+  "wins": 27,
+  "losses": 14,
+  "win_rate": 65.85,
+  "total_pnl": -1042.4917,
+  "by_symbol": {
+    "BTCUSDT": {
+      "wins": 0,
+      "losses": 4,
+      "pnl": -550.4292
+    },
+    "SUIUSDT": {
+      "wins": 27,
+      "losses": 3,
+      "pnl": 310.0831
+    },
+    "XRPUSDT": {
+      "wins": 0,
+      "losses": 3,
+      "pnl": -148.6328
+    },
+    "ETHUSDT": {
+      "wins": 0,
+      "losses": 2,
+      "pnl": -163.4479
+    },
+    "SOLUSDT": {
+      "wins": 0,
+      "losses": 2,
+      "pnl": -490.0648
+    }
+  },
+  "anomalies": [
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SUIUSDT_1770927081512"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 3,
+      "last_trade_id": "BTCUSDT_1770926981044"
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770926970604",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770926981699",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770926970818",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770926981929",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770927081512",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929270395",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929336946",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929348046",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929403528",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929414633",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929425688",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929436741",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929447782",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929458827",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929469892",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929480927",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "ETHUSDT_1770926970182",
+      "symbol": "ETHUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "ETHUSDT_1770926981263",
+      "symbol": "ETHUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929491977",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929503034",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929514096",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929525224",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929536269",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929547324",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929558459",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929569566",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929580677",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929591770",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929602796",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929635914",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929790705",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929801767",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929812846",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770929557754",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770926969924",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770926981044",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SOLUSDT_1770926970384",
+      "symbol": "SOLUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SOLUSDT_1770926981501",
+      "symbol": "SOLUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770927824560",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929823912",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770929557754",
+      "symbol": "BTCUSDT",
+      "roi_pct": -156.94
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770926969924",
+      "symbol": "BTCUSDT",
+      "roi_pct": -115.42
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770926981044",
+      "symbol": "BTCUSDT",
+      "roi_pct": -114.13
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "SOLUSDT_1770926970384",
+      "symbol": "SOLUSDT",
+      "roi_pct": -247.17
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "SOLUSDT_1770926981501",
+      "symbol": "SOLUSDT",
+      "roi_pct": -242.89
+    }
+  ]
+}

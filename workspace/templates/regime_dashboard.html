@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Regime Lab</title>
+    <style>
+        /* ─── Cyberpunk Dark Theme ─── */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-card: #12121a;
+            --bg-card-hover: #1a1a28;
+            --border: #2a2a3a;
+            --text-primary: #e0e0f0;
+            --text-secondary: #8888aa;
+            --text-dim: #555577;
+            --accent-cyan: #00f0ff;
+            --accent-magenta: #ff00aa;
+            --accent-green: #00ff88;
+            --accent-red: #ff3355;
+            --accent-yellow: #ffcc00;
+            --glow-cyan: 0 0 20px rgba(0, 240, 255, 0.3);
+            --glow-green: 0 0 20px rgba(0, 255, 136, 0.3);
+            --glow-red: 0 0 20px rgba(255, 51, 85, 0.3);
+        }
+
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Courier New', 'Consolas', monospace;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Scanline effect */
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(0, 240, 255, 0.015) 2px,
+                rgba(0, 240, 255, 0.015) 4px
+            );
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* ─── Header ─── */
+        .header {
+            text-align: center;
+            padding: 30px 20px 20px;
+            border-bottom: 1px solid var(--border);
+            background: linear-gradient(180deg, rgba(0, 240, 255, 0.05) 0%, transparent 100%);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: var(--accent-cyan);
+            text-shadow: var(--glow-cyan);
+            margin-bottom: 6px;
+        }
+
+        .header .subtitle {
+            font-size: 12px;
+            color: var(--text-dim);
+            letter-spacing: 3px;
+        }
+
+        .header .update-info {
+            margin-top: 12px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .header .update-info .timestamp {
+            color: var(--accent-cyan);
+            font-weight: bold;
+        }
+
+        .pulse-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-green);
+            margin-right: 6px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; box-shadow: 0 0 4px var(--accent-green); }
+            50% { opacity: 0.4; box-shadow: 0 0 12px var(--accent-green); }
+        }
+
+        /* ─── Cards Grid ─── */
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            padding: 30px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            width: 320px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+            opacity: 0.5;
+        }
+
+        .card:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--accent-cyan);
+            box-shadow: var(--glow-cyan);
+            transform: translateY(-2px);
+        }
+
+        .card.clean { border-left: 3px solid var(--accent-green); }
+        .card.clean::before { background: linear-gradient(90deg, transparent, var(--accent-green), transparent); }
+
+        .card.noise { border-left: 3px solid var(--accent-red); }
+        .card.noise::before { background: linear-gradient(90deg, transparent, var(--accent-red), transparent); }
+
+        .card.unknown { border-left: 3px solid var(--text-dim); }
+
+        /* Symbol header */
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .symbol-name {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .price {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* Status Badge */
+        .status-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .status-badge.clean {
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid rgba(0, 255, 136, 0.3);
+            color: var(--accent-green);
+            text-shadow: var(--glow-green);
+        }
+
+        .status-badge.noise {
+            background: rgba(255, 51, 85, 0.1);
+            border: 1px solid rgba(255, 51, 85, 0.3);
+            color: var(--accent-red);
+            text-shadow: var(--glow-red);
+        }
+
+        .status-badge.unknown {
+            background: rgba(85, 85, 119, 0.1);
+            border: 1px solid rgba(85, 85, 119, 0.3);
+            color: var(--text-dim);
+        }
+
+        /* ─── Indicator Rows ─── */
+        .indicator {
+            margin-bottom: 14px;
+        }
+
+        .indicator-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 12px;
+        }
+
+        .indicator-label {
+            color: var(--text-secondary);
+            letter-spacing: 1px;
+        }
+
+        .indicator-value {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .indicator-value.pass { color: var(--accent-green); }
+        .indicator-value.fail { color: var(--accent-red); }
+
+        /* Progress bars */
+        .progress-track {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 3px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+            transition: width 0.6s ease, background 0.3s ease;
+        }
+
+        /* Threshold marker */
+        .threshold-marker {
+            position: absolute;
+            top: -2px;
+            width: 2px;
+            height: 10px;
+            background: var(--accent-yellow);
+            opacity: 0.8;
+        }
+
+        /* CHOP: red if above threshold */
+        .progress-fill.chop-pass { background: linear-gradient(90deg, var(--accent-green), #00cc66); }
+        .progress-fill.chop-fail { background: linear-gradient(90deg, var(--accent-red), #cc2244); }
+
+        /* ER: green if above threshold */
+        .progress-fill.er-pass { background: linear-gradient(90deg, var(--accent-green), var(--accent-cyan)); }
+        .progress-fill.er-fail { background: linear-gradient(90deg, var(--accent-red), #cc5544); }
+
+        /* ADX: green if above threshold */
+        .progress-fill.adx-pass { background: linear-gradient(90deg, var(--accent-cyan), var(--accent-green)); }
+        .progress-fill.adx-fail { background: linear-gradient(90deg, var(--accent-red), var(--accent-magenta)); }
+
+        /* ─── Footer ─── */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 11px;
+            color: var(--text-dim);
+            letter-spacing: 2px;
+        }
+
+        .footer .legend {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 10px;
+            font-size: 12px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend-dot {
+            width: 10px; height: 10px;
+            border-radius: 50%;
+        }
+
+        .legend-dot.green { background: var(--accent-green); }
+        .legend-dot.red { background: var(--accent-red); }
+        .legend-dot.yellow { background: var(--accent-yellow); }
+
+        /* ─── Error State ─── */
+        .error-banner {
+            text-align: center;
+            padding: 20px;
+            color: var(--accent-red);
+            font-size: 14px;
+            display: none;
+        }
+
+        /* ─── Loading shimmer ─── */
+        @keyframes shimmer {
+            0% { background-position: -200px 0; }
+            100% { background-position: 200px 0; }
+        }
+
+        .loading .card {
+            background: linear-gradient(90deg, var(--bg-card) 0%, var(--bg-card-hover) 50%, var(--bg-card) 100%);
+            background-size: 400px 100%;
+            animation: shimmer 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Market Regime Lab</h1>
+        <div class="subtitle">TRIPLE NOISE FILTER &mdash; SIDECAR MONITOR</div>
+        <div class="update-info">
+            <span class="pulse-dot" id="pulse"></span>
+            Last update: <span class="timestamp" id="last-update">--:--:--</span>
+        </div>
+    </div>
+
+    <div class="error-banner" id="error-banner">
+        Waiting for regime_lab.py to start...
+    </div>
+
+    <div class="cards-container" id="cards-container">
+        <!-- Cards injected by JS -->
+    </div>
+
+    <div class="footer">
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-dot green"></div>
+                <span>CHOP &lt; 61.8</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-dot green"></div>
+                <span>ER &gt; 0.25</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-dot green"></div>
+                <span>ADX &gt; 20</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-dot yellow"></div>
+                <span>= Threshold</span>
+            </div>
+        </div>
+        <div>REGIME LAB v1.0 &mdash; Parallel Sidecar &mdash; Does NOT touch trade_bot.py</div>
+    </div>
+
+    <script>
+        const SYMBOLS = ['BTCUSDT', 'ETHUSDT', 'SOLUSDT'];
+        const SYMBOL_LABELS = {
+            'BTCUSDT': { name: 'BTC', icon: '₿' },
+            'ETHUSDT': { name: 'ETH', icon: 'Ξ' },
+            'SOLUSDT': { name: 'SOL', icon: '◎' },
+        };
+
+        const THRESHOLDS = {
+            chop: 61.8,
+            er: 0.25,
+            adx: 20,
+        };
+
+        function createCard(symbol) {
+            const info = SYMBOL_LABELS[symbol] || { name: symbol, icon: '?' };
+            return `
+                <div class="card unknown" id="card-${symbol}">
+                    <div class="card-header">
+                        <span class="symbol-name">${info.icon} ${info.name}</span>
+                        <span class="price" id="price-${symbol}">--</span>
+                    </div>
+                    <div class="status-badge unknown" id="badge-${symbol}">
+                        LOADING...
+                    </div>
+
+                    <div class="indicator">
+                        <div class="indicator-header">
+                            <span class="indicator-label">CHOP (14)</span>
+                            <span class="indicator-value" id="chop-val-${symbol}">--</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="threshold-marker" style="left: ${THRESHOLDS.chop}%"></div>
+                            <div class="progress-fill" id="chop-bar-${symbol}" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="indicator">
+                        <div class="indicator-header">
+                            <span class="indicator-label">ER (10)</span>
+                            <span class="indicator-value" id="er-val-${symbol}">--</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="threshold-marker" style="left: 25%"></div>
+                            <div class="progress-fill" id="er-bar-${symbol}" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="indicator">
+                        <div class="indicator-header">
+                            <span class="indicator-label">ADX (14)</span>
+                            <span class="indicator-value" id="adx-val-${symbol}">--</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="threshold-marker" style="left: ${THRESHOLDS.adx}%"></div>
+                            <div class="progress-fill" id="adx-bar-${symbol}" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Initialize cards
+        const container = document.getElementById('cards-container');
+        container.innerHTML = SYMBOLS.map(createCard).join('');
+
+        function updateCard(symbol, data) {
+            const card = document.getElementById(`card-${symbol}`);
+            const badge = document.getElementById(`badge-${symbol}`);
+            const priceEl = document.getElementById(`price-${symbol}`);
+
+            if (!card || !data) return;
+
+            const status = (data.status || 'UNKNOWN').toUpperCase();
+
+            // Update card border
+            card.className = `card ${status.toLowerCase()}`;
+
+            // Update badge
+            badge.className = `status-badge ${status.toLowerCase()}`;
+            if (status === 'CLEAN') {
+                badge.innerHTML = '&#x2705; ALLOW';
+            } else if (status === 'NOISE') {
+                badge.innerHTML = '&#x26D4; BLOCKED';
+            } else {
+                badge.innerHTML = status;
+            }
+
+            // Price
+            if (data.price != null) {
+                priceEl.textContent = '$' + Number(data.price).toLocaleString(undefined, {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: data.price > 100 ? 2 : 4
+                });
+            }
+
+            // CHOP (inverted: lower is better, so PASS when < 61.8)
+            updateIndicator(symbol, 'chop', data.chop, THRESHOLDS.chop, 100, true);
+
+            // ER (higher is better, PASS when > 0.25)
+            updateIndicator(symbol, 'er', data.er, THRESHOLDS.er, 1.0, false);
+
+            // ADX (higher is better, PASS when > 20)
+            updateIndicator(symbol, 'adx', data.adx, THRESHOLDS.adx, 100, false);
+        }
+
+        function updateIndicator(symbol, name, value, threshold, maxVal, invertPass) {
+            const valEl = document.getElementById(`${name}-val-${symbol}`);
+            const barEl = document.getElementById(`${name}-bar-${symbol}`);
+
+            if (value == null) {
+                valEl.textContent = 'N/A';
+                valEl.className = 'indicator-value';
+                barEl.style.width = '0%';
+                return;
+            }
+
+            // Display value
+            const displayVal = name === 'er' ? value.toFixed(3) : value.toFixed(1);
+            valEl.textContent = displayVal;
+
+            // Pass/fail logic
+            const pass = invertPass ? (value < threshold) : (value > threshold);
+            valEl.className = `indicator-value ${pass ? 'pass' : 'fail'}`;
+
+            // Bar width (percentage of max)
+            const pct = Math.min(100, Math.max(0, (value / maxVal) * 100));
+            barEl.style.width = pct + '%';
+
+            // Bar color class
+            barEl.className = `progress-fill ${name}-${pass ? 'pass' : 'fail'}`;
+        }
+
+        async function fetchStatus() {
+            try {
+                const resp = await fetch('/api/status');
+                if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+                const data = await resp.json();
+
+                if (data.error) {
+                    document.getElementById('error-banner').style.display = 'block';
+                    document.getElementById('error-banner').textContent = data.error;
+                    return;
+                }
+
+                document.getElementById('error-banner').style.display = 'none';
+
+                // Update timestamp
+                if (data.last_update) {
+                    document.getElementById('last-update').textContent = data.last_update;
+                }
+
+                // Update each symbol card
+                for (const sym of SYMBOLS) {
+                    if (data[sym]) {
+                        updateCard(sym, data[sym]);
+                    }
+                }
+            } catch (err) {
+                document.getElementById('error-banner').style.display = 'block';
+                document.getElementById('error-banner').textContent =
+                    'Connection error: ' + err.message;
+            }
+        }
+
+        // Initial fetch + auto-refresh every 3 seconds
+        fetchStatus();
+        setInterval(fetchStatus, 3000);
+    </script>
+</body>
+</html>

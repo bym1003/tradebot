@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prediction Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #05070f;
+      --card: #0d1224;
+      --line: #1f2a4a;
+      --text: #d4deff;
+      --muted: #8692ba;
+      --neon-cyan: #35f3ff;
+      --neon-yellow: #ffd84d;
+      --neon-pink: #ff3da5;
+      --good: #42ff88;
+      --warn: #ffb347;
+      --bad: #ff5f7a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: "Space Mono", monospace;
+      background:
+        radial-gradient(1200px 700px at 80% -10%, rgba(53, 243, 255, 0.12), transparent 55%),
+        radial-gradient(900px 600px at 10% 110%, rgba(255, 61, 165, 0.16), transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .topbar {
+      display: flex;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding: 14px 16px;
+      background: linear-gradient(180deg, rgba(14, 19, 38, 0.9), rgba(8, 12, 26, 0.9));
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 0 36px rgba(53, 243, 255, 0.07);
+    }
+
+    .title {
+      font-family: "Orbitron", sans-serif;
+      letter-spacing: 0.08em;
+      font-size: 1.1rem;
+      color: var(--neon-cyan);
+      text-transform: uppercase;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .control {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    select, button {
+      font-family: "Space Mono", monospace;
+      border: 1px solid var(--line);
+      background: #0a1022;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+
+    button {
+      cursor: pointer;
+      background: linear-gradient(180deg, #10264a, #0d1e3b);
+      color: var(--neon-cyan);
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 2fr 1fr;
+      margin-bottom: 14px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(15, 22, 43, 0.95), rgba(10, 15, 31, 0.95));
+      padding: 14px;
+    }
+
+    .card-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--muted);
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .chart-wrap {
+      height: 320px;
+    }
+
+    .gauge-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .gauge {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 10px;
+      background: rgba(5, 9, 19, 0.75);
+    }
+
+    .ring {
+      width: 132px;
+      height: 132px;
+      margin: 8px auto 12px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      position: relative;
+      background: conic-gradient(var(--neon-cyan) calc(var(--pct) * 1%), #1a2240 0);
+    }
+
+    .ring::before {
+      content: "";
+      position: absolute;
+      width: 94px;
+      height: 94px;
+      border-radius: 50%;
+      background: #080d1b;
+      border: 1px solid #222e54;
+    }
+
+    .ring > span {
+      position: relative;
+      z-index: 1;
+      font-size: 1rem;
+      color: #e7eeff;
+    }
+
+    .gauge-label {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.83rem;
+    }
+
+    .signal {
+      margin-top: 8px;
+      text-align: center;
+      font-family: "Orbitron", sans-serif;
+      letter-spacing: 0.05em;
+      font-size: 0.95rem;
+    }
+
+    .signal.good { color: var(--good); }
+    .signal.warn { color: var(--warn); }
+    .signal.bad { color: var(--bad); }
+
+    .table-wrap {
+      overflow: auto;
+      max-height: 420px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #1a2342;
+      white-space: nowrap;
+    }
+
+    th {
+      color: var(--muted);
+      text-align: left;
+      background: rgba(10, 16, 33, 0.95);
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    .long { color: var(--good); }
+    .short { color: var(--bad); }
+    .neutral { color: var(--warn); }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .gauge-row {
+        grid-template-columns: 1fr;
+      }
+      .chart-wrap {
+        height: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <div class="title">Market Prediction Monitor</div>
+        <div class="meta">Kalman + Hurst + Rolling Z-Score</div>
+      </div>
+      <div class="control">
+        <label for="symbolSelect">Symbol</label>
+        <select id="symbolSelect"></select>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-title">
+          <span>Real Price vs Kalman Filter</span>
+          <span id="lastTick">--</span>
+        </div>
+        <div class="chart-wrap"><canvas id="priceChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">
+          <span>Signal Gauges</span>
+          <span id="latestAction">NEUTRAL</span>
+        </div>
+        <div class="gauge-row">
+          <div class="gauge">
+            <div class="ring" id="hurstRing" style="--pct:0"><span id="hurstVal">--</span></div>
+            <div class="gauge-label">Hurst Index</div>
+            <div class="signal" id="hurstState">UNKNOWN</div>
+          </div>
+          <div class="gauge">
+            <div class="ring" id="zRing" style="--pct:0"><span id="zVal">--</span></div>
+            <div class="gauge-label">Z-Score</div>
+            <div class="signal" id="zState">NEUTRAL</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>Prediction Log</span>
+        <span id="rowsCount">0 rows</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Symbol</th>
+              <th>Real</th>
+              <th>Kalman</th>
+              <th>Hurst</th>
+              <th>Z</th>
+              <th>Regime</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="logBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      symbol: "BTCUSDT",
+      chart: null,
+      allSymbols: [],
+      items: []
+    };
+
+    const colorByAction = (action) => {
+      if (!action) return "neutral";
+      if (action.includes("LONG")) return "long";
+      if (action.includes("SHORT")) return "short";
+      return "neutral";
+    };
+
+    const fmt = (n, d = 4) => {
+      const x = Number(n);
+      return Number.isFinite(x) ? x.toFixed(d) : "--";
+    };
+
+    const fmtTime = (ms) => {
+      const x = Number(ms);
+      if (!Number.isFinite(x)) return "--";
+      return new Date(x).toLocaleTimeString();
+    };
+
+    function initChart() {
+      const ctx = document.getElementById("priceChart");
+      state.chart = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels: [],
+          datasets: [
+            {
+              label: "Real Price",
+              data: [],
+              borderColor: "#ffffff",
+              borderWidth: 2,
+              pointRadius: 0,
+              tension: 0.2
+            },
+            {
+              label: "Kalman Price",
+              data: [],
+              borderColor: "#ffd84d",
+              borderWidth: 2,
+              pointRadius: 0,
+              tension: 0.2
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: false,
+          plugins: {
+            legend: {
+              labels: { color: "#b3c1ef" }
+            }
+          },
+          scales: {
+            x: {
+              ticks: { color: "#7f8dbb", maxTicksLimit: 9 },
+              grid: { color: "rgba(46, 58, 97, 0.35)" }
+            },
+            y: {
+              ticks: { color: "#7f8dbb" },
+              grid: { color: "rgba(46, 58, 97, 0.35)" }
+            }
+          }
+        }
+      });
+    }
+
+    function setRing(el, pct, color) {
+      const safePct = Math.max(0, Math.min(100, pct));
+      el.style.setProperty("--pct", String(safePct));
+      el.style.background = `conic-gradient(${color} ${safePct}%, #1a2240 0)`;
+    }
+
+    function updateGauges(latest) {
+      const hurst = Number(latest?.hurst);
+      const z = Number(latest?.z_score);
+      const action = latest?.predicted_action || "NEUTRAL";
+
+      document.getElementById("latestAction").textContent = action;
+
+      const hVal = Number.isFinite(hurst) ? hurst : null;
+      const hurstRing = document.getElementById("hurstRing");
+      const hurstVal = document.getElementById("hurstVal");
+      const hurstState = document.getElementById("hurstState");
+      if (hVal === null) {
+        hurstVal.textContent = "--";
+        hurstState.textContent = "UNKNOWN";
+        hurstState.className = "signal neutral";
+        setRing(hurstRing, 0, "#6f7ca8");
+      } else {
+        hurstVal.textContent = hVal.toFixed(3);
+        const hurstPct = Math.max(0, Math.min(100, hVal * 100));
+        const trend = hVal > 0.60 ? "TRENDING" : (hVal < 0.50 ? "MEAN-REV" : "MIXED");
+        const color = hVal > 0.60 ? "#42ff88" : (hVal < 0.50 ? "#ffb347" : "#35f3ff");
+        hurstState.textContent = trend;
+        hurstState.className = `signal ${hVal > 0.60 ? "good" : "warn"}`;
+        setRing(hurstRing, hurstPct, color);
+      }
+
+      const zVal = Number.isFinite(z) ? z : null;
+      const zRing = document.getElementById("zRing");
+      const zText = document.getElementById("zVal");
+      const zState = document.getElementById("zState");
+      if (zVal === null) {
+        zText.textContent = "--";
+        zState.textContent = "NEUTRAL";
+        zState.className = "signal neutral";
+        setRing(zRing, 0, "#6f7ca8");
+      } else {
+        zText.textContent = zVal.toFixed(3);
+        const zPct = Math.max(0, Math.min(100, ((zVal + 3) / 6) * 100));
+        const isExtreme = Math.abs(zVal) >= 2;
+        const color = zVal >= 2 ? "#ff5f7a" : (zVal <= -2 ? "#42ff88" : "#35f3ff");
+        const text = zVal >= 2 ? "OVERBOUGHT" : (zVal <= -2 ? "OVERSOLD" : "NEUTRAL");
+        zState.textContent = text;
+        zState.className = `signal ${isExtreme ? "bad" : "warn"}`;
+        setRing(zRing, zPct, color);
+      }
+    }
+
+    function updateChart(items) {
+      const labels = items.map(x => fmtTime(x.timestamp));
+      const real = items.map(x => Number(x.real_price));
+      const kalman = items.map(x => Number(x.kalman_price));
+      state.chart.data.labels = labels;
+      state.chart.data.datasets[0].data = real;
+      state.chart.data.datasets[1].data = kalman;
+      state.chart.update();
+    }
+
+    function updateTable(items) {
+      const body = document.getElementById("logBody");
+      const rows = items.slice(-120).reverse();
+      document.getElementById("rowsCount").textContent = `${rows.length} rows`;
+      body.innerHTML = rows.map((x) => {
+        const cls = colorByAction(x.predicted_action || "");
+        return `
+          <tr>
+            <td>${fmtTime(x.timestamp)}</td>
+            <td>${x.symbol || ""}</td>
+            <td>${fmt(x.real_price, 2)}</td>
+            <td>${fmt(x.kalman_price, 2)}</td>
+            <td>${x.hurst == null ? "--" : fmt(x.hurst, 4)}</td>
+            <td>${fmt(x.z_score, 4)}</td>
+            <td>${x.regime || ""}</td>
+            <td class="${cls}">${x.predicted_action || ""}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function syncSymbolOptions(symbols) {
+      if (!symbols || !symbols.length) return;
+      const select = document.getElementById("symbolSelect");
+      const prev = state.symbol;
+      select.innerHTML = symbols.map((s) => `<option value="${s}">${s}</option>`).join("");
+      state.symbol = symbols.includes(prev) ? prev : symbols[0];
+      select.value = state.symbol;
+    }
+
+    async function fetchPredictions() {
+      const url = `/api/predictions?limit=500&symbol=${encodeURIComponent(state.symbol)}`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      return await res.json();
+    }
+
+    async function refresh() {
+      try {
+        const data = await fetchPredictions();
+        syncSymbolOptions(data.symbols || []);
+        const items = data.items || [];
+        state.items = items;
+
+        if (items.length) {
+          updateChart(items);
+          updateTable(items);
+        } else {
+          updateChart([]);
+          updateTable([]);
+        }
+
+        const latest = (data.latest || {})[state.symbol] || items[items.length - 1] || null;
+        updateGauges(latest);
+        document.getElementById("lastTick").textContent = latest ? fmtTime(latest.timestamp) : "--";
+      } catch (err) {
+        document.getElementById("lastTick").textContent = "load error";
+      }
+    }
+
+    function bindEvents() {
+      const select = document.getElementById("symbolSelect");
+      select.addEventListener("change", () => {
+        state.symbol = select.value;
+        refresh();
+      });
+      document.getElementById("refreshBtn").addEventListener("click", refresh);
+    }
+
+    initChart();
+    bindEvents();
+    refresh();
+    setInterval(refresh, 3000);
+  </script>
+</body>
+</html>

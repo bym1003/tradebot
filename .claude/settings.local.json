@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(python -c:*)",
+      "Bash(python:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(tasklist:*)",
+      "Bash(curl:*)",
+      "Bash(start /B python:*)",
+      "Bash(cmd /c \"set PYTHONIOENCODING=utf-8 && start /B python workspace\\\\scripts\\\\monitor_server.py\")",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(cmd /c \"set PYTHONIOENCODING=utf-8 && start /B python workspace\\\\scripts\\\\trade_bot.py\")",
+      "Bash(cmd /c \"set PYTHONIOENCODING=utf-8 && start \"\" /B python workspace\\\\scripts\\\\monitor_server.py\")",
+      "Bash(cmd /c \"set PYTHONIOENCODING=utf-8 && start \"\" /B python workspace/scripts/monitor_server.py\")",
+      "Bash(cmd /c \"set PYTHONIOENCODING=utf-8 && start \"\" /B python workspace/scripts/trade_bot.py\")",
+      "Bash(findstr:*)",
+      "Bash(more:*)",
+      "Bash(powershell.exe -Command \"try { Stop-Process -Name python -Force -ErrorAction Stop; Write-Host ''Stopped python processes'' } catch { Write-Host ''No python processes running'' }\")",
+      "Bash(powershell.exe -Command:*)",
+      "WebFetch(domain:www.bitget.com)",
+      "Bash(wmic process where \"name='python.exe'\" get processid,commandline:*)",
+      "Bash(taskkill:*)",
+      "Bash(wmic process where \"name=''python.exe''\" get processid)",
+      "Bash(ls:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(D:)",
+      "Bash(wmic process:*)"
+    ]
+  }
+}

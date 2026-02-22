@@ -1,0 +1,784 @@
+{
+  "total": 263,
+  "wins": 117,
+  "losses": 146,
+  "win_rate": 44.49,
+  "total_pnl": -1940.5376,
+  "by_symbol": {
+    "BTCUSDT": {
+      "wins": 13,
+      "losses": 20,
+      "pnl": -882.9949
+    },
+    "SUIUSDT": {
+      "wins": 46,
+      "losses": 30,
+      "pnl": 54.8652
+    },
+    "XRPUSDT": {
+      "wins": 21,
+      "losses": 22,
+      "pnl": -161.3868
+    },
+    "ETHUSDT": {
+      "wins": 21,
+      "losses": 29,
+      "pnl": -399.4458
+    },
+    "SOLUSDT": {
+      "wins": 16,
+      "losses": 45,
+      "pnl": -551.5753
+    }
+  },
+  "anomalies": [
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_buy",
+      "count": 3,
+      "last_trade_id": "BTCUSDT_1770996789721"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_buy",
+      "count": 4,
+      "last_trade_id": "BTCUSDT_1770996835457"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_buy",
+      "count": 5,
+      "last_trade_id": "BTCUSDT_1770996847029"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_buy",
+      "count": 6,
+      "last_trade_id": "BTCUSDT_1770996778513"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_buy",
+      "count": 7,
+      "last_trade_id": "BTCUSDT_1770996824148"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SUIUSDT_1770927081512"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SUIUSDT_1770972509804"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SUIUSDT_1770996710932"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 4,
+      "last_trade_id": "SUIUSDT_1770998085868"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 5,
+      "last_trade_id": "SUIUSDT_1770998399208"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 6,
+      "last_trade_id": "SUIUSDT_1770998716042"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 7,
+      "last_trade_id": "SUIUSDT_1770999097351"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 8,
+      "last_trade_id": "SUIUSDT_1770999411656"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_buy",
+      "count": 9,
+      "last_trade_id": "SUIUSDT_1770999423171"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 3,
+      "last_trade_id": "XRPUSDT_1770996711237"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 4,
+      "last_trade_id": "XRPUSDT_1770998086102"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 5,
+      "last_trade_id": "XRPUSDT_1770998399439"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 6,
+      "last_trade_id": "XRPUSDT_1770998716281"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 7,
+      "last_trade_id": "XRPUSDT_1770999097572"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 8,
+      "last_trade_id": "XRPUSDT_1770999412085"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_buy",
+      "count": 9,
+      "last_trade_id": "XRPUSDT_1770999423406"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 3,
+      "last_trade_id": "ETHUSDT_1770995385071"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 4,
+      "last_trade_id": "ETHUSDT_1770995703608"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 5,
+      "last_trade_id": "ETHUSDT_1770995714954"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 6,
+      "last_trade_id": "ETHUSDT_1770996029659"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 7,
+      "last_trade_id": "ETHUSDT_1770996348434"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 8,
+      "last_trade_id": "ETHUSDT_1770996359737"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 9,
+      "last_trade_id": "ETHUSDT_1770996710427"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 10,
+      "last_trade_id": "ETHUSDT_1770997026903"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 11,
+      "last_trade_id": "ETHUSDT_1770998085349"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 12,
+      "last_trade_id": "ETHUSDT_1770998398753"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 13,
+      "last_trade_id": "ETHUSDT_1770998715451"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 14,
+      "last_trade_id": "ETHUSDT_1770999096827"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 15,
+      "last_trade_id": "ETHUSDT_1770999410926"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 16,
+      "last_trade_id": "ETHUSDT_1770999736479"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 17,
+      "last_trade_id": "ETHUSDT_1771000049374"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 18,
+      "last_trade_id": "ETHUSDT_1771000363599"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 19,
+      "last_trade_id": "ETHUSDT_1771000374753"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 20,
+      "last_trade_id": "ETHUSDT_1771000385901"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 21,
+      "last_trade_id": "ETHUSDT_1771002240114"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "ETHUSDT_buy",
+      "count": 22,
+      "last_trade_id": "ETHUSDT_1771005608484"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 3,
+      "last_trade_id": "BTCUSDT_1770926981044"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 4,
+      "last_trade_id": "BTCUSDT_1770982418909"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 5,
+      "last_trade_id": "BTCUSDT_1770995703371"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 6,
+      "last_trade_id": "BTCUSDT_1770998085109"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "BTCUSDT_sell",
+      "count": 7,
+      "last_trade_id": "BTCUSDT_1770999410530"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "XRPUSDT_sell",
+      "count": 3,
+      "last_trade_id": "XRPUSDT_1770989592773"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_sell",
+      "count": 3,
+      "last_trade_id": "SUIUSDT_1771059068916"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_sell",
+      "count": 4,
+      "last_trade_id": "SUIUSDT_1771060310258"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_sell",
+      "count": 5,
+      "last_trade_id": "SUIUSDT_1771063245200"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SUIUSDT_sell",
+      "count": 6,
+      "last_trade_id": "SUIUSDT_1771064494873"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SOLUSDT_1770977741025"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SOLUSDT_1770977829783"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 4,
+      "last_trade_id": "SOLUSDT_1770977840936"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SOLUSDT_1770977885188"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 4,
+      "last_trade_id": "SOLUSDT_1770977896319"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 5,
+      "last_trade_id": "SOLUSDT_1770977907491"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SOLUSDT_1770994112246"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 3,
+      "last_trade_id": "SOLUSDT_1770995703887"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 4,
+      "last_trade_id": "SOLUSDT_1770995715185"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 5,
+      "last_trade_id": "SOLUSDT_1770996029894"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 6,
+      "last_trade_id": "SOLUSDT_1770996348658"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 7,
+      "last_trade_id": "SOLUSDT_1770996359960"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 8,
+      "last_trade_id": "SOLUSDT_1770996710685"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 9,
+      "last_trade_id": "SOLUSDT_1770998085592"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 10,
+      "last_trade_id": "SOLUSDT_1770998398972"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 11,
+      "last_trade_id": "SOLUSDT_1770998715754"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 12,
+      "last_trade_id": "SOLUSDT_1770999097117"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 13,
+      "last_trade_id": "SOLUSDT_1770999411269"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 14,
+      "last_trade_id": "SOLUSDT_1770999422877"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 15,
+      "last_trade_id": "SOLUSDT_1770999736701"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 16,
+      "last_trade_id": "SOLUSDT_1771000049600"
+    },
+    {
+      "type": "consecutive_same_direction_losses",
+      "key": "SOLUSDT_buy",
+      "count": 17,
+      "last_trade_id": "SOLUSDT_1771020872531"
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770926970604",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770926981699",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770926970818",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770926981929",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770927081512",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929270395",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929336946",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929348046",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929403528",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929414633",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929425688",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929436741",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929447782",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929458827",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929469892",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929480927",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "ETHUSDT_1770926970182",
+      "symbol": "ETHUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "ETHUSDT_1770926981263",
+      "symbol": "ETHUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929491977",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929503034",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929514096",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929525224",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929536269",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929547324",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929558459",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929569566",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929580677",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929591770",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929602796",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929635914",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929790705",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929801767",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929812846",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770929557754",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770926969924",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "BTCUSDT_1770926981044",
+      "symbol": "BTCUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SOLUSDT_1770926970384",
+      "symbol": "SOLUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SOLUSDT_1770926981501",
+      "symbol": "SOLUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "XRPUSDT_1770927824560",
+      "symbol": "XRPUSDT",
+      "leverage": 100,
+      "max_allowed": 50
+    },
+    {
+      "type": "leverage_exceeded",
+      "trade_id": "SUIUSDT_1770929823912",
+      "symbol": "SUIUSDT",
+      "leverage": 125,
+      "max_allowed": 50
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770929557754",
+      "symbol": "BTCUSDT",
+      "roi_pct": -156.94
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770926969924",
+      "symbol": "BTCUSDT",
+      "roi_pct": -115.42
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "BTCUSDT_1770926981044",
+      "symbol": "BTCUSDT",
+      "roi_pct": -114.13
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "SOLUSDT_1770926970384",
+      "symbol": "SOLUSDT",
+      "roi_pct": -247.17
+    },
+    {
+      "type": "roi_below_negative_100",
+      "trade_id": "SOLUSDT_1770926981501",
+      "symbol": "SOLUSDT",
+      "roi_pct": -242.89
+    }
+  ]
+}

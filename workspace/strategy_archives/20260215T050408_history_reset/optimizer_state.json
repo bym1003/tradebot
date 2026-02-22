@@ -1,0 +1,14 @@
+{
+  "total_trades": 0,
+  "killzone_stats": {},
+  "poi_type_stats": {},
+  "leverage_adjustment": 1.0,
+  "risk_adjustment": 1.0,
+  "confidence_bonus": {},
+  "consecutive_wins": 0,
+  "consecutive_losses": 0,
+  "circuit_breaker_active": false,
+  "circuit_breaker_until": 0,
+  "symbol_stats": {},
+  "trades": []
+}

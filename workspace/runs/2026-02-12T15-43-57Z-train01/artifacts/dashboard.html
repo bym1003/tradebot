@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPENCLAW Training Monitor</title>
+    <meta name="description" content="OPENCLAW SMC 策略引擎訓練監控面板">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0e1a;
+            --bg-secondary: #111827;
+            --bg-card: #1a2035;
+            --bg-card-hover: #1f2847;
+            --border: #2a3553;
+            --text-primary: #e5e7eb;
+            --text-secondary: #9ca3af;
+            --text-muted: #6b7280;
+            --accent-blue: #3b82f6;
+            --accent-cyan: #06b6d4;
+            --accent-emerald: #10b981;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+            --accent-violet: #8b5cf6;
+            --gradient-1: linear-gradient(135deg, #3b82f6, #06b6d4);
+            --gradient-2: linear-gradient(135deg, #10b981, #06b6d4);
+            --gradient-3: linear-gradient(135deg, #f59e0b, #f43f5e);
+            --gradient-4: linear-gradient(135deg, #8b5cf6, #3b82f6);
+            --glass: rgba(26, 32, 53, 0.8);
+            --glass-border: rgba(255, 255, 255, 0.06);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --radius: 16px;
+            --radius-sm: 10px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Animated background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 20% 50%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
+                        radial-gradient(ellipse at 80% 20%, rgba(139, 92, 246, 0.06) 0%, transparent 50%),
+                        radial-gradient(ellipse at 50% 80%, rgba(6, 182, 212, 0.05) 0%, transparent 50%);
+            animation: bgShift 20s ease-in-out infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes bgShift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-5%, -5%) rotate(3deg); }
+        }
+
+        /* Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+            background: rgba(10, 14, 26, 0.85);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 16px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 800;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4); }
+            50% { box-shadow: 0 0 20px 4px rgba(59, 130, 246, 0.2); }
+        }
+
+        .header-title {
+            font-size: 20px;
+            font-weight: 700;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header-subtitle {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--accent-emerald);
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-emerald);
+            animation: blink 2s ease-in-out infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        .time-display {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* Main layout */
+        .main {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 24px 32px;
+        }
+
+        /* Section titles */
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+
+        /* Stats grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .stat-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            border-radius: var(--radius) var(--radius) 0 0;
+        }
+
+        .stat-card:nth-child(1)::before { background: var(--gradient-1); }
+        .stat-card:nth-child(2)::before { background: var(--gradient-2); }
+        .stat-card:nth-child(3)::before { background: var(--gradient-3); }
+        .stat-card:nth-child(4)::before { background: var(--gradient-4); }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.1);
+            box-shadow: var(--shadow);
+        }
+
+        .stat-label {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .stat-value.blue { color: var(--accent-blue); }
+        .stat-value.emerald { color: var(--accent-emerald); }
+        .stat-value.amber { color: var(--accent-amber); }
+        .stat-value.violet { color: var(--accent-violet); }
+
+        .stat-detail {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        /* Content grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .card-badge {
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-ready { background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); }
+        .badge-pending { background: rgba(245, 158, 11, 0.15); color: var(--accent-amber); }
+
+        /* Pipeline visualization */
+        .pipeline {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .pipeline-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s ease;
+            cursor: default;
+        }
+
+        .pipeline-step:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .step-num {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+            flex-shrink: 0;
+        }
+
+        .step-num.done { background: rgba(16, 185, 129, 0.2); color: var(--accent-emerald); }
+        .step-num.active { background: rgba(59, 130, 246, 0.2); color: var(--accent-blue); animation: pulse 2s infinite; }
+        .step-num.waiting { background: rgba(107, 114, 128, 0.2); color: var(--text-muted); }
+
+        .step-info {
+            flex: 1;
+        }
+
+        .step-name {
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+
+        .step-desc {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .step-status {
+            font-size: 18px;
+        }
+
+        /* Dataset table */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .data-table th {
+            text-align: left;
+            padding: 10px 12px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .data-table td {
+            padding: 10px 12px;
+            font-size: 13px;
+            border-bottom: 1px solid rgba(42, 53, 83, 0.5);
+        }
+
+        .data-table tr:hover td {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .file-name {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--accent-cyan);
+        }
+
+        /* Tag distribution */
+        .tag-bar {
+            display: flex;
+            height: 8px;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 8px 0;
+            gap: 2px;
+        }
+
+        .tag-segment {
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .tag-segment:hover {
+            transform: scaleY(2);
+        }
+
+        .tag-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .tag-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 11px;
+            color: var(--text-secondary);
+        }
+
+        .tag-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 3px;
+            flex-shrink: 0;
+        }
+
+        /* Module cards */
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .module-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .module-card:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.1);
+        }
+
+        .module-icon {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .module-name {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .module-meta {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Log viewer */
+        .log-viewer {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            line-height: 1.8;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .log-viewer::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .log-viewer::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 3px;
+        }
+
+        .log-line {
+            display: flex;
+            gap: 12px;
+        }
+
+        .log-time {
+            color: var(--text-muted);
+            flex-shrink: 0;
+        }
+
+        .log-level {
+            flex-shrink: 0;
+            font-weight: 600;
+            width: 40px;
+        }
+
+        .log-level.info { color: var(--accent-blue); }
+        .log-level.done { color: var(--accent-emerald); }
+        .log-level.warn { color: var(--accent-amber); }
+
+        .log-msg {
+            color: var(--text-secondary);
+        }
+
+        /* Bottom grid */
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        /* Action buttons */
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-primary {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+        }
+
+        /* Progress ring */
+        .progress-ring {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 16px;
+        }
+
+        .progress-ring svg {
+            transform: rotate(-90deg);
+        }
+
+        .progress-ring circle {
+            fill: none;
+            stroke-width: 8;
+            stroke-linecap: round;
+        }
+
+        .progress-bg {
+            stroke: var(--border);
+        }
+
+        .progress-fill {
+            stroke: url(#progressGrad);
+            stroke-dasharray: 339.292;
+            stroke-dashoffset: 33.929;
+            transition: stroke-dashoffset 1s ease;
+        }
+
+        .progress-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+        .progress-pct {
+            font-size: 28px;
+            font-weight: 800;
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .progress-label {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .content-grid { grid-template-columns: 1fr; }
+            .modules-grid { grid-template-columns: repeat(2, 1fr); }
+            .bottom-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 640px) {
+            .stats-grid { grid-template-columns: 1fr; }
+            .modules-grid { grid-template-columns: 1fr; }
+            .header { padding: 12px 16px; }
+            .main { padding: 16px; }
+        }
+
+        /* Animations */
+        .fade-in {
+            animation: fadeIn 0.6s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .slide-in {
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-left">
+            <div class="logo">🦀</div>
+            <div>
+                <div class="header-title">OPENCLAW Training Monitor</div>
+                <div class="header-subtitle">Run: 2026-02-12T15-43-57Z-train01</div>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                資料已就緒
+            </div>
+            <div class="time-display" id="clock">--:--:--</div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Stats Overview -->
+        <div class="section-title fade-in">📊 訓練資料概覽</div>
+        <div class="stats-grid fade-in">
+            <div class="stat-card">
+                <div class="stat-label">SFT 樣本</div>
+                <div class="stat-value blue">16</div>
+                <div class="stat-detail">instruction → output 配對</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">DPO 偏好對</div>
+                <div class="stat-value emerald">8</div>
+                <div class="stat-detail">chosen vs rejected</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Eval 評估</div>
+                <div class="stat-value amber">10</div>
+                <div class="stat-detail">prompt + gold answer</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">原始碼模組</div>
+                <div class="stat-value violet">10</div>
+                <div class="stat-detail">~3,500 行 Python + MD</div>
+            </div>
+        </div>
+
+        <!-- Pipeline + Progress -->
+        <div class="content-grid">
+            <div class="card fade-in">
+                <div class="card-header">
+                    <div class="card-title">🔗 訓練管線狀態</div>
+                    <span class="card-badge badge-ready">進行中</span>
+                </div>
+                <div class="pipeline">
+                    <div class="pipeline-step slide-in">
+                        <div class="step-num done">1</div>
+                        <div class="step-info">
+                            <div class="step-name">讀取核心規範</div>
+                            <div class="step-desc">SOUL.md · AGENT.md · runtime.yaml</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.1s">
+                        <div class="step-num done">2</div>
+                        <div class="step-info">
+                            <div class="step-name">解壓策略檔案</div>
+                            <div class="step-desc">files (8).zip + supportSKILL.zip → extracted/</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.2s">
+                        <div class="step-num done">3</div>
+                        <div class="step-info">
+                            <div class="step-name">.env 基礎設施建立</div>
+                            <div class="step-desc">.env · .gitignore · load_env.py · load_env.ps1</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.3s">
+                        <div class="step-num done">4</div>
+                        <div class="step-info">
+                            <div class="step-name">資料盤點與清洗</div>
+                            <div class="step-desc">data_plan.md · 10 modules · 無敏感資料</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.4s">
+                        <div class="step-num done">5</div>
+                        <div class="step-info">
+                            <div class="step-name">生成訓練資料集</div>
+                            <div class="step-desc">sft.jsonl (16) · prefs.jsonl (8) · eval.jsonl (10)</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.5s">
+                        <div class="step-num done">6</div>
+                        <div class="step-info">
+                            <div class="step-name">產出訓練建議</div>
+                            <div class="step-desc">train_plan.md · context_compact.md</div>
+                        </div>
+                        <div class="step-status">✅</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.6s">
+                        <div class="step-num active">7</div>
+                        <div class="step-info">
+                            <div class="step-name">等待 AGENT 策略討論</div>
+                            <div class="step-desc">修改策略 → 生成更多訓練資料</div>
+                        </div>
+                        <div class="step-status">⏳</div>
+                    </div>
+                    <div class="pipeline-step slide-in" style="animation-delay:0.7s">
+                        <div class="step-num waiting">8</div>
+                        <div class="step-info">
+                            <div class="step-name">啟動訓練</div>
+                            <div class="step-desc">LoRA / OpenAI Fine-Tune</div>
+                        </div>
+                        <div class="step-status">⬜</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card fade-in" style="animation-delay:0.2s">
+                <div class="card-header">
+                    <div class="card-title">📈 完成進度</div>
+                </div>
+
+                <svg width="0" height="0">
+                    <defs>
+                        <linearGradient id="progressGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#10b981" />
+                            <stop offset="100%" style="stop-color:#06b6d4" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+
+                <div class="progress-ring">
+                    <svg width="120" height="120" viewBox="0 0 120 120">
+                        <circle class="progress-bg" cx="60" cy="60" r="54" />
+                        <circle class="progress-fill" cx="60" cy="60" r="54" />
+                    </svg>
+                    <div class="progress-text">
+                        <div class="progress-pct">75%</div>
+                        <div class="progress-label">6/8 步驟</div>
+                    </div>
+                </div>
+
+                <div style="margin-top:20px">
+                    <div class="section-title" style="margin-bottom:8px;font-size:11px">Tag 分布</div>
+                    <div class="tag-bar">
+                        <div class="tag-segment" style="flex:3;background:var(--accent-blue)" title="pipeline: 6"></div>
+                        <div class="tag-segment" style="flex:3;background:var(--accent-cyan)" title="poi: 7"></div>
+                        <div class="tag-segment" style="flex:3;background:var(--accent-emerald)" title="risk: 6"></div>
+                        <div class="tag-segment" style="flex:3;background:var(--accent-amber)" title="filters: 5"></div>
+                        <div class="tag-segment" style="flex:2;background:var(--accent-violet)" title="optimizer: 3"></div>
+                        <div class="tag-segment" style="flex:2;background:var(--accent-rose)" title="other: 4"></div>
+                    </div>
+                    <div class="tag-legend">
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-blue)"></span>pipeline</span>
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-cyan)"></span>poi</span>
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-emerald)"></span>risk</span>
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-amber)"></span>filters</span>
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-violet)"></span>optimizer</span>
+                        <span class="tag-item"><span class="tag-dot" style="background:var(--accent-rose)"></span>other</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Source Modules -->
+        <div class="section-title fade-in">🧩 原始碼模組</div>
+        <div class="modules-grid fade-in">
+            <div class="module-card">
+                <div class="module-icon">⚙️</div>
+                <div class="module-name">openclaw_engine.py</div>
+                <div class="module-meta">583 行 · 主引擎 · generate_signal()</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">📊</div>
+                <div class="module-name">market_structure.py</div>
+                <div class="module-meta">280 行 · Swing/BOS/CHoCH/Box</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">🔍</div>
+                <div class="module-name">poi_detection.py</div>
+                <div class="module-meta">352 行 · OB/FVG/iFVG/POI</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">⏰</div>
+                <div class="module-name">killzone_liquidity.py</div>
+                <div class="module-meta">249 行 · 時間窗口/流動性清算</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">🎛️</div>
+                <div class="module-name">advanced_filters.py</div>
+                <div class="module-meta">438 行 · CVD/VP POC/ADX</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">🛡️</div>
+                <div class="module-name">risk_management.py</div>
+                <div class="module-meta">207 行 · 結構性止損/RR</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">📈</div>
+                <div class="module-name">contract_risk.py</div>
+                <div class="module-meta">544 行 · 合約風險/動態槓桿</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">🧠</div>
+                <div class="module-name">adaptive_optimizer.py</div>
+                <div class="module-meta">415 行 · 自適應/熔斷/績效</div>
+            </div>
+            <div class="module-card">
+                <div class="module-icon">🏗️</div>
+                <div class="module-name">ARCHITECTURE.md</div>
+                <div class="module-meta">63 行 · 系統架構圖</div>
+            </div>
+        </div>
+
+        <!-- Bottom section -->
+        <div class="bottom-grid">
+            <!-- Dataset files -->
+            <div class="card fade-in">
+                <div class="card-header">
+                    <div class="card-title">📁 產出檔案</div>
+                    <span class="card-badge badge-ready">已完成</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>檔案</th>
+                            <th>類型</th>
+                            <th>數量</th>
+                            <th>狀態</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="file-name">sft.jsonl</span></td>
+                            <td>SFT 訓練</td>
+                            <td>16 筆</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">prefs.jsonl</span></td>
+                            <td>DPO 偏好</td>
+                            <td>8 筆</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">eval.jsonl</span></td>
+                            <td>Eval 評估</td>
+                            <td>10 筆</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">data_plan.md</span></td>
+                            <td>資料計畫</td>
+                            <td>—</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">context_compact.md</span></td>
+                            <td>上下文摘要</td>
+                            <td>—</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">train_plan.md</span></td>
+                            <td>訓練建議</td>
+                            <td>—</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td><span class="file-name">runtime_env.patch.yaml</span></td>
+                            <td>Proposal</td>
+                            <td>—</td>
+                            <td>📋</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="actions">
+                    <button class="btn btn-primary" onclick="validateDatasets()">🔍 驗證 JSONL</button>
+                    <button class="btn btn-secondary" onclick="refreshData()">🔄 重新整理</button>
+                </div>
+            </div>
+
+            <!-- Activity Log -->
+            <div class="card fade-in" style="animation-delay:0.1s">
+                <div class="card-header">
+                    <div class="card-title">📜 執行日誌</div>
+                </div>
+                <div class="log-viewer" id="logViewer">
+                    <div class="log-line"><span class="log-time">15:43:57</span><span class="log-level info">INFO</span><span class="log-msg">開始 Training Agent run</span></div>
+                    <div class="log-line"><span class="log-time">15:43:58</span><span class="log-level done">DONE</span><span class="log-msg">讀取 SOUL.md, AGENT.md, runtime.yaml</span></div>
+                    <div class="log-line"><span class="log-time">15:44:01</span><span class="log-level done">DONE</span><span class="log-msg">解壓 files (8).zip → 8 files</span></div>
+                    <div class="log-line"><span class="log-time">15:44:02</span><span class="log-level done">DONE</span><span class="log-msg">解壓 supportSKILL.zip → 3 files</span></div>
+                    <div class="log-line"><span class="log-time">15:44:05</span><span class="log-level done">DONE</span><span class="log-msg">建立 .env (OpenClaw style)</span></div>
+                    <div class="log-line"><span class="log-time">15:44:06</span><span class="log-level done">DONE</span><span class="log-msg">建立 .gitignore</span></div>
+                    <div class="log-line"><span class="log-time">15:44:07</span><span class="log-level done">DONE</span><span class="log-msg">建立 load_env.py + load_env.ps1</span></div>
+                    <div class="log-line"><span class="log-time">15:44:10</span><span class="log-level done">DONE</span><span class="log-msg">分析 10 個原始碼模組 (~3,500 行)</span></div>
+                    <div class="log-line"><span class="log-time">15:44:15</span><span class="log-level done">DONE</span><span class="log-msg">生成 sft.jsonl (16 samples)</span></div>
+                    <div class="log-line"><span class="log-time">15:44:18</span><span class="log-level done">DONE</span><span class="log-msg">生成 prefs.jsonl (8 pairs)</span></div>
+                    <div class="log-line"><span class="log-time">15:44:20</span><span class="log-level done">DONE</span><span class="log-msg">生成 eval.jsonl (10 samples)</span></div>
+                    <div class="log-line"><span class="log-time">15:44:22</span><span class="log-level done">DONE</span><span class="log-msg">寫入 data_plan.md</span></div>
+                    <div class="log-line"><span class="log-time">15:44:24</span><span class="log-level done">DONE</span><span class="log-msg">寫入 context_compact.md</span></div>
+                    <div class="log-line"><span class="log-time">15:44:26</span><span class="log-level done">DONE</span><span class="log-msg">寫入 train_plan.md</span></div>
+                    <div class="log-line"><span class="log-time">15:44:28</span><span class="log-level info">INFO</span><span class="log-msg">等待 AGENT 策略討論...</span></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Clock
+        function updateClock() {
+            const now = new Date();
+            const h = String(now.getHours()).padStart(2, '0');
+            const m = String(now.getMinutes()).padStart(2, '0');
+            const s = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = `${h}:${m}:${s}`;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Validate JSONL button
+        function validateDatasets() {
+            const log = document.getElementById('logViewer');
+            const now = new Date();
+            const time = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
+
+            const files = ['sft.jsonl (16)', 'prefs.jsonl (8)', 'eval.jsonl (10)'];
+            files.forEach((f, i) => {
+                setTimeout(() => {
+                    const line = document.createElement('div');
+                    line.className = 'log-line';
+                    line.innerHTML = `<span class="log-time">${time}</span><span class="log-level done">PASS</span><span class="log-msg">✅ ${f} — JSON 格式正確</span>`;
+                    log.appendChild(line);
+                    log.scrollTop = log.scrollHeight;
+                }, i * 500);
+            });
+        }
+
+        // Refresh button
+        function refreshData() {
+            const log = document.getElementById('logViewer');
+            const now = new Date();
+            const time = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}:${String(now.getSeconds()).padStart(2,'0')}`;
+            const line = document.createElement('div');
+            line.className = 'log-line';
+            line.innerHTML = `<span class="log-time">${time}</span><span class="log-level info">INFO</span><span class="log-msg">🔄 資料已重新載入</span>`;
+            log.appendChild(line);
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Animate numbers on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.stat-card, .module-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

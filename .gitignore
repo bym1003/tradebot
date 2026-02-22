@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Extracted data (large files)
+workspace/training_trading_bot/extracted/
+
+# Run artifacts (optional — uncomment if you don't want to track)
+# workspace/runs/
+
+# Windows reserved filename
+nul
+

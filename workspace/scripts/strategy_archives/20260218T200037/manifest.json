@@ -1,0 +1,11 @@
+{
+  "timestamp": "20260218T200037",
+  "iso_time": "2026-02-18T20:00:37.517565",
+  "reason": "fix closed-position migration and restart live loop",
+  "modified_files": [
+    "workspace/scripts/core/virtual_broker.py",
+    "workspace/scripts/dashboard/monitor_server.py"
+  ],
+  "extra_notes": "",
+  "archived_files": []
+}

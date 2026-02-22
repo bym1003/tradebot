@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-02-15T05:04:08.085013",
+  "reason": "Full history reset: fresh 000 start for scalping mode",
+  "archived_files": [
+    "bot_state.json",
+    "major_events.jsonl",
+    "optimizer_state.json",
+    "paper_trades.jsonl",
+    "sft_training_data.jsonl",
+    "virtual_broker.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "timestamp": "20260218T203032",
+  "iso_time": "2026-02-18T20:30:32.579948",
+  "reason": "loose-entry strict-exit profile tuning",
+  "modified_files": [
+    "workspace/scripts/core/trade_bot.py",
+    "workspace/scripts/core/virtual_broker.py"
+  ],
+  "extra_notes": "",
+  "archived_files": []
+}

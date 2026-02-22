@@ -1,0 +1,17 @@
+{
+  "timestamp": "20260215T045904",
+  "iso_time": "2026-02-15T04:59:04.962203",
+  "reason": "Pre-scalping-mode: loosen filters for small account",
+  "modified_files": [
+    "trade_bot.py",
+    "virtual_broker.py",
+    "virtual_broker.json",
+    "optimizer_state.json"
+  ],
+  "extra_notes": "",
+  "archived_files": [
+    "openclaw_strategy.py",
+    "trade_bot.py",
+    "virtual_broker.py"
+  ]
+}

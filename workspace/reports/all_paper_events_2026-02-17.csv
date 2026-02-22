@@ -1,0 +1,534 @@
+record_kind,source_file,source_line,id,symbol,side_or_action,entry_price,close_price,event_price,size,leverage,pnl,status,open_time,close_time,event_time,close_reason,type_or_tag,bias,killzone,forced,trigger_price
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,1,,BTCUSDT,buy,,,67100.0,,,,,,,2026-02-12T17:13:14.799611,MANUAL_TEST,,,,,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,2,,ETHUSDT,buy,,,1925.74,,,,,,,2026-02-13T04:00:34.829486,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,3,,SOLUSDT,sell,,,77.617,,,,,,,2026-02-13T04:00:35.029745,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,4,,SUIUSDT,buy,,,0.9127,,,,,,,2026-02-13T04:00:35.231109,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,5,,XRPUSDT,buy,,,1.3645,,,,,,,2026-02-13T04:00:35.441658,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,6,,ETHUSDT,buy,,,1925.01,,,,,,,2026-02-13T04:00:45.860493,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,7,,SOLUSDT,sell,,,77.645,,,,,,,2026-02-13T04:00:46.069190,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,8,,SUIUSDT,buy,,,0.9126,,,,,,,2026-02-13T04:00:46.286671,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,9,,XRPUSDT,buy,,,1.3648,,,,,,,2026-02-13T04:00:46.490670,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,10,,ETHUSDT,buy,,,1924.48,,,,,,,2026-02-13T04:00:56.937743,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,11,,SOLUSDT,sell,,,77.637,,,,,,,2026-02-13T04:00:57.144691,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,12,,SUIUSDT,buy,,,0.9122,,,,,,,2026-02-13T04:00:57.352444,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,13,,XRPUSDT,buy,,,1.3642,,,,,,,2026-02-13T04:00:57.558595,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,14,,BTCUSDT,sell,,,65919.9,,,,,,,2026-02-13T04:08:07.735756,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,15,,ETHUSDT,buy,,,1927.99,,,,,,,2026-02-13T04:08:07.947271,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,16,,SOLUSDT,sell,,,77.497,,,,,,,2026-02-13T04:08:08.161266,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,17,,SUIUSDT,buy,,,0.9115,,,,,,,2026-02-13T04:08:08.372942,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,18,,XRPUSDT,buy,,,1.3633,,,,,,,2026-02-13T04:08:08.591299,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,19,,BTCUSDT,sell,,,65902.7,,,,,,,2026-02-13T04:08:18.811166,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,20,,ETHUSDT,buy,,,1927.15,,,,,,,2026-02-13T04:08:19.033784,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,21,,SOLUSDT,sell,,,77.521,,,,,,,2026-02-13T04:08:19.245156,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,22,,SUIUSDT,buy,,,0.9111,,,,,,,2026-02-13T04:08:19.455861,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,23,,XRPUSDT,buy,,,1.363,,,,,,,2026-02-13T04:08:19.664713,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,24,,BTCUSDT,sell,,,65857.8,,,,,,,2026-02-13T04:08:46.732262,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,25,,ETHUSDT,buy,,,1925.53,,,,,,,2026-02-13T04:08:46.949326,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,26,,SOLUSDT,sell,,,77.455,,,,,,,2026-02-13T04:08:47.158515,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,27,,SUIUSDT,buy,,,0.91,,,,,,,2026-02-13T04:08:47.373241,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,28,,XRPUSDT,buy,,,1.362,,,,,,,2026-02-13T04:08:47.579230,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,29,,BTCUSDT,sell,,,65860.3,,,,,,,2026-02-13T04:08:57.865317,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,30,,ETHUSDT,buy,,,1925.29,,,,,,,2026-02-13T04:08:58.085387,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,31,,SOLUSDT,sell,,,77.496,,,,,,,2026-02-13T04:08:58.300602,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,32,,SUIUSDT,buy,,,0.9103,,,,,,,2026-02-13T04:08:58.517556,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,33,,XRPUSDT,buy,,,1.3619,,,,,,,2026-02-13T04:08:58.739437,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,34,,BTCUSDT,sell,,,65822.7,,,,,,,2026-02-13T04:09:29.925564,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,35,,ETHUSDT,buy,,,1924.3,,,,,,,2026-02-13T04:09:30.183682,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,36,,SOLUSDT,sell,,,77.402,,,,,,,2026-02-13T04:09:30.385942,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,37,,SUIUSDT,buy,,,0.909,,,,,,,2026-02-13T04:09:30.606783,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,38,,XRPUSDT,buy,,,1.361,,,,,,,2026-02-13T04:09:30.818331,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,39,,BTCUSDT,sell,,,65829.4,,,,,,,2026-02-13T04:09:41.045816,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,40,,ETHUSDT,buy,,,1924.14,,,,,,,2026-02-13T04:09:41.264358,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,41,,SOLUSDT,sell,,,77.428,,,,,,,2026-02-13T04:09:41.502409,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,42,,SUIUSDT,buy,,,0.9095,,,,,,,2026-02-13T04:09:41.699659,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,43,,XRPUSDT,buy,,,1.361,,,,,,,2026-02-13T04:09:41.931905,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,44,,SUIUSDT,buy,,,0.9058,,,,,,,2026-02-13T04:11:21.513108,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,45,,XRPUSDT,sell,,,1.3574,,,,,,,2026-02-13T04:23:44.561919,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,46,,SUIUSDT,buy,,,0.904,,,,,,,2026-02-13T04:47:50.396834,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,47,,SUIUSDT,buy,,,0.9033,,,,,,,2026-02-13T04:48:56.947964,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,48,,SUIUSDT,buy,,,0.9034,,,,,,,2026-02-13T04:49:08.047917,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,49,,SUIUSDT,buy,,,0.9039,,,,,,,2026-02-13T04:50:03.530329,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,50,,SUIUSDT,buy,,,0.9026,,,,,,,2026-02-13T04:50:14.634998,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,51,,SUIUSDT,buy,,,0.9031,,,,,,,2026-02-13T04:50:25.689256,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,52,,SUIUSDT,buy,,,0.9036,,,,,,,2026-02-13T04:50:36.742424,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,53,,XRPUSDT,sell,,,1.3528,,,,,,,2026-02-13T04:50:36.952499,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,54,,SUIUSDT,buy,,,0.904,,,,,,,2026-02-13T04:50:47.783963,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,55,,SUIUSDT,buy,,,0.9028,,,,,,,2026-02-13T04:50:58.828294,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,56,,SUIUSDT,buy,,,0.902,,,,,,,2026-02-13T04:51:09.893155,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,57,,SUIUSDT,buy,,,0.9024,,,,,,,2026-02-13T04:51:20.928410,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,58,,SUIUSDT,buy,,,0.9022,,,,,,,2026-02-13T04:51:31.978336,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,59,,ETHUSDT,buy,,,1910.99,,,,,,,2026-02-13T04:51:42.624685,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,60,,SUIUSDT,buy,,,0.9017,,,,,,,2026-02-13T04:51:43.035570,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,61,,SUIUSDT,buy,,,0.9011,,,,,,,2026-02-13T04:51:54.097418,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,62,,SUIUSDT,buy,,,0.9011,,,,,,,2026-02-13T04:52:05.225127,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,63,,XRPUSDT,sell,,,1.3501,,,,,,,2026-02-13T04:52:05.443066,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,64,,SUIUSDT,buy,,,0.9012,,,,,,,2026-02-13T04:52:16.270199,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,65,,SUIUSDT,buy,,,0.9019,,,,,,,2026-02-13T04:52:27.326073,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,66,,BTCUSDT,sell,,,65297.0,,,,,,,2026-02-13T04:52:37.755445,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,67,,SUIUSDT,buy,,,0.9023,,,,,,,2026-02-13T04:52:38.460640,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,68,,SUIUSDT,buy,,,0.904,,,,,,,2026-02-13T04:52:49.567511,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,69,,SUIUSDT,buy,,,0.9039,,,,,,,2026-02-13T04:53:00.678240,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,70,,SUIUSDT,buy,,,0.9038,,,,,,,2026-02-13T04:53:11.772221,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,71,,SUIUSDT,buy,,,0.904,,,,,,,2026-02-13T04:53:22.797546,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,72,,SUIUSDT,buy,,,0.9041,,,,,,,2026-02-13T04:53:55.915399,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,73,,SUIUSDT,buy,,,0.9041,,,,,,,2026-02-13T04:56:30.707596,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,74,,SUIUSDT,buy,,,0.9037,,,,,,,2026-02-13T04:56:41.768559,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,75,,SUIUSDT,buy,,,0.9036,,,,,,,2026-02-13T04:56:52.847735,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,76,,SUIUSDT,buy,,,0.9041,,,,,,,2026-02-13T04:57:03.913502,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,77,,BTCUSDT,buy,,,66310.6,,,,,,,2026-02-13T16:24:22.484290,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,78,,ETHUSDT,buy,,,1940.72,,,,,,,2026-02-13T16:24:22.708263,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,79,,SOLUSDT,buy,,,79.102,,,,,,,2026-02-13T16:24:22.926279,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,80,,BTCUSDT,buy,,,66304.0,,,,,,,2026-02-13T16:24:33.638066,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,81,,ETHUSDT,buy,,,1940.6,,,,,,,2026-02-13T16:24:33.893462,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,82,,SOLUSDT,buy,,,79.088,,,,,,,2026-02-13T16:24:34.114832,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,83,,BTCUSDT,buy,,,66390.0,,,,,,,2026-02-13T16:32:00.011835,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,84,,ETHUSDT,buy,,,1953.48,,,,,,,2026-02-13T17:13:53.165693,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,85,,SOLUSDT,buy,,,79.392,,,,,,,2026-02-13T17:13:53.380387,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,86,,ETHUSDT,buy,,,1953.65,,,,,,,2026-02-13T17:14:04.269122,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,87,,SOLUSDT,buy,,,80.049,,,,,,,2026-02-13T18:15:07.657019,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,88,,SOLUSDT,buy,,,80.086,,,,,,,2026-02-13T18:15:18.832368,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,89,,SOLUSDT,buy,,,80.087,,,,,,,2026-02-13T18:15:29.964612,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,90,,SOLUSDT,buy,,,80.087,,,,,,,2026-02-13T18:15:41.026924,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,91,,SOLUSDT,buy,,,80.064,,,,,,,2026-02-13T18:15:52.146634,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,92,,SOLUSDT,buy,,,80.097,,,,,,,2026-02-13T18:16:03.381142,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,93,,SOLUSDT,buy,,,80.113,,,,,,,2026-02-13T18:16:14.432273,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,94,,SOLUSDT,buy,,,80.066,,,,,,,2026-02-13T18:16:25.455965,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,95,,SOLUSDT,buy,,,80.042,,,,,,,2026-02-13T18:16:36.491843,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,96,,SOLUSDT,buy,,,80.081,,,,,,,2026-02-13T18:16:47.620075,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,97,,SOLUSDT,buy,,,80.141,,,,,,,2026-02-13T18:16:58.676812,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,98,,SOLUSDT,buy,,,80.123,,,,,,,2026-02-13T18:17:09.784938,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,99,,SOLUSDT,buy,,,80.108,,,,,,,2026-02-13T18:17:20.938396,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,100,,SOLUSDT,buy,,,80.07,,,,,,,2026-02-13T18:17:32.000543,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,101,,SOLUSDT,buy,,,80.152,,,,,,,2026-02-13T18:17:43.069650,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,102,,SOLUSDT,buy,,,80.151,,,,,,,2026-02-13T18:17:54.130278,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,103,,SOLUSDT,buy,,,80.123,,,,,,,2026-02-13T18:18:05.190827,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,104,,SOLUSDT,buy,,,80.144,,,,,,,2026-02-13T18:18:16.321638,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,105,,SOLUSDT,buy,,,80.148,,,,,,,2026-02-13T18:18:27.493012,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,106,,ETHUSDT,buy,,,1958.01,,,,,,,2026-02-13T18:23:49.368299,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,107,,XRPUSDT,buy,,,1.3652,,,,,,,2026-02-13T19:02:19.002165,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,108,,XRPUSDT,buy,,,1.3605,,,,,,,2026-02-13T19:32:21.448678,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,109,,XRPUSDT,buy,,,1.3602,,,,,,,2026-02-13T19:33:28.668354,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,110,,BTCUSDT,sell,,,66753.3,,,,,,,2026-02-13T19:33:38.911117,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,111,,SOLUSDT,buy,,,79.826,,,,,,,2026-02-13T19:33:39.347504,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,112,,BTCUSDT,buy,,,66768.3,,,,,,,2026-02-13T19:33:50.087332,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,113,,SUIUSDT,sell,,,0.9256,,,,,,,2026-02-13T19:55:46.004689,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,114,,SUIUSDT,sell,,,0.9211,,,,,,,2026-02-13T20:37:30.976691,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,115,,BTCUSDT,buy,,,67451.0,,,,,,,2026-02-13T21:30:12.810698,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,116,,ETHUSDT,buy,,,1974.09,,,,,,,2026-02-13T21:30:13.067819,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,117,,SOLUSDT,sell,,,80.52,,,,,,,2026-02-13T21:30:13.297657,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,118,,SOLUSDT,sell,,,80.733,,,,,,,2026-02-13T21:30:24.469347,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,119,,SOLUSDT,sell,,,80.727,,,,,,,2026-02-13T21:30:35.672476,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,120,,SOLUSDT,sell,,,80.503,,,,,,,2026-02-13T21:30:46.944151,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,121,,SOLUSDT,sell,,,80.362,,,,,,,2026-02-13T21:30:58.075750,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,122,,XRPUSDT,sell,,,1.3746,,,,,,,2026-02-13T21:33:12.775727,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,123,,BTCUSDT,buy,,,67409.2,,,,,,,2026-02-13T21:33:23.062996,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,124,,ETHUSDT,buy,,,1971.61,,,,,,,2026-02-13T21:33:23.296913,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,125,,SOLUSDT,sell,,,80.64,,,,,,,2026-02-13T21:33:56.952074,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,126,,XRPUSDT,sell,,,1.3794,,,,,,,2026-02-13T21:34:08.519385,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,127,,SOLUSDT,sell,,,80.567,,,,,,,2026-02-13T21:34:19.192134,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,128,,XRPUSDT,sell,,,1.3794,,,,,,,2026-02-13T21:34:20.762093,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,129,,SOLUSDT,sell,,,80.636,,,,,,,2026-02-13T21:34:31.516142,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,130,,XRPUSDT,sell,,,1.3806,,,,,,,2026-02-13T21:34:32.221109,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,131,,SOLUSDT,sell,,,80.652,,,,,,,2026-02-13T21:34:43.027196,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,132,,XRPUSDT,sell,,,1.3806,,,,,,,2026-02-13T21:34:43.536472,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,133,,SOLUSDT,sell,,,80.671,,,,,,,2026-02-13T21:34:54.295376,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,134,,XRPUSDT,sell,,,1.3806,,,,,,,2026-02-13T21:34:54.819499,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,135,,XRPUSDT,sell,,,1.3797,,,,,,,2026-02-13T21:35:06.042453,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,136,,XRPUSDT,sell,,,1.3801,,,,,,,2026-02-13T21:35:17.158136,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,137,,XRPUSDT,sell,,,1.379,,,,,,,2026-02-13T21:35:28.329642,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,138,,XRPUSDT,sell,,,1.3793,,,,,,,2026-02-13T21:35:39.488399,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,139,,XRPUSDT,sell,,,1.38,,,,,,,2026-02-13T21:35:50.724842,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,140,,XRPUSDT,sell,,,1.3806,,,,,,,2026-02-13T21:36:01.960063,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,141,,XRPUSDT,sell,,,1.3795,,,,,,,2026-02-13T21:36:13.119614,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,142,,XRPUSDT,sell,,,1.3775,,,,,,,2026-02-13T21:36:24.278084,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,143,,XRPUSDT,sell,,,1.3775,,,,,,,2026-02-13T21:36:35.535047,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,144,,XRPUSDT,sell,,,1.3773,,,,,,,2026-02-13T21:36:46.796976,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,145,,XRPUSDT,sell,,,1.3771,,,,,,,2026-02-13T21:36:57.961686,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,146,,XRPUSDT,sell,,,1.3774,,,,,,,2026-02-13T21:52:13.914509,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,147,,SOLUSDT,sell,,,80.268,,,,,,,2026-02-13T21:58:10.031495,,,bearish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,148,,SUIUSDT,buy,,,0.9269,,,,,,,2026-02-13T22:23:07.883671,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,149,,SOLUSDT,buy,,,80.897,,,,,,,2026-02-13T22:33:12.787501,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,150,,SUIUSDT,buy,,,0.9374,,,,,,,2026-02-13T22:33:13.016735,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,151,,SUIUSDT,buy,,,0.9345,,,,,,,2026-02-13T22:33:57.587890,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,152,,ETHUSDT,buy,,,1986.21,,,,,,,2026-02-13T22:34:19.466598,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,153,,SUIUSDT,buy,,,0.9413,,,,,,,2026-02-13T22:34:19.926353,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,154,,BTCUSDT,buy,,,67713.3,,,,,,,2026-02-13T22:45:54.504968,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,155,,SUIUSDT,buy,,,0.9444,,,,,,,2026-02-13T22:45:55.316065,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,156,,XRPUSDT,buy,,,1.3894,,,,,,,2026-02-13T22:45:55.568764,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,157,,SOLUSDT,buy,,,81.476,,,,,,,2026-02-13T22:46:06.276186,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,158,,SUIUSDT,buy,,,0.944,,,,,,,2026-02-13T22:46:51.248284,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,159,,SUIUSDT,buy,,,0.9441,,,,,,,2026-02-13T22:47:47.252302,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,160,,SUIUSDT,buy,,,0.944,,,,,,,2026-02-13T22:47:58.443108,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,161,,SOLUSDT,buy,,,81.793,,,,,,,2026-02-13T22:48:09.512968,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,162,,SUIUSDT,buy,,,0.945,,,,,,,2026-02-13T22:48:09.774845,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,163,,XRPUSDT,buy,,,1.3919,,,,,,,2026-02-13T22:48:10.095569,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,164,,ETHUSDT,buy,,,1997.91,,,,,,,2026-02-13T22:48:20.675043,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,165,,SOLUSDT,buy,,,81.81,,,,,,,2026-02-13T22:48:20.969205,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,166,,SUIUSDT,buy,,,0.9454,,,,,,,2026-02-13T22:48:21.201921,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,167,,XRPUSDT,buy,,,1.3923,,,,,,,2026-02-13T22:48:21.429438,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,168,,ETHUSDT,buy,,,1997.93,,,,,,,2026-02-13T22:48:31.978591,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,169,,SOLUSDT,buy,,,81.796,,,,,,,2026-02-13T22:48:32.249545,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,170,,ETHUSDT,buy,,,1991.09,,,,,,,2026-02-13T22:53:46.582148,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,171,,SOLUSDT,buy,,,81.453,,,,,,,2026-02-13T22:53:46.806615,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,172,,SUIUSDT,buy,,,0.9398,,,,,,,2026-02-13T22:53:47.054965,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,173,,ETHUSDT,buy,,,1990.2,,,,,,,2026-02-13T22:53:57.744211,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,174,,SOLUSDT,buy,,,81.393,,,,,,,2026-02-13T22:53:58.019098,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,175,,SUIUSDT,buy,,,0.9397,,,,,,,2026-02-13T22:53:58.267003,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,176,,ETHUSDT,buy,,,1996.74,,,,,,,2026-02-13T23:02:37.959197,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,177,,ETHUSDT,buy,,,1997.29,,,,,,,2026-02-13T23:02:49.319146,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,178,,ETHUSDT,buy,,,1997.47,,,,,,,2026-02-13T23:03:00.663303,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,179,,ETHUSDT,buy,,,1996.79,,,,,,,2026-02-13T23:03:12.094931,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,180,,ETHUSDT,buy,,,1995.36,,,,,,,2026-02-13T23:03:23.342898,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,181,,ETHUSDT,buy,,,1994.41,,,,,,,2026-02-13T23:03:34.582003,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,182,,ETHUSDT,buy,,,1991.35,,,,,,,2026-02-13T23:03:45.769959,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,183,,ETHUSDT,buy,,,1991.14,,,,,,,2026-02-13T23:03:57.022755,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,184,,ETHUSDT,buy,,,1997.39,,,,,,,2026-02-13T23:09:10.528552,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,185,,ETHUSDT,buy,,,1997.51,,,,,,,2026-02-13T23:09:22.258032,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,186,,ETHUSDT,buy,,,2006.64,,,,,,,2026-02-13T23:09:33.628381,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,187,,SOLUSDT,buy,,,81.807,,,,,,,2026-02-13T23:09:33.854581,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,188,,SUIUSDT,buy,,,0.945,,,,,,,2026-02-13T23:09:34.190316,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,189,,XRPUSDT,buy,,,1.395,,,,,,,2026-02-13T23:09:34.529125,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,190,,ETHUSDT,buy,,,2006.7,,,,,,,2026-02-13T23:09:45.075718,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,191,,SOLUSDT,buy,,,81.775,,,,,,,2026-02-13T23:09:45.371518,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,192,,SUIUSDT,buy,,,0.944,,,,,,,2026-02-13T23:09:45.657528,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,193,,XRPUSDT,buy,,,1.3934,,,,,,,2026-02-13T23:09:45.891962,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,194,,ETHUSDT,buy,,,2019.51,,,,,,,2026-02-13T23:15:03.611592,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,195,,SOLUSDT,buy,,,82.247,,,,,,,2026-02-13T23:15:03.890517,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,196,,SUIUSDT,buy,,,0.9475,,,,,,,2026-02-13T23:15:04.139094,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,197,,XRPUSDT,buy,,,1.3943,,,,,,,2026-02-13T23:15:04.429408,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,198,,ETHUSDT,buy,,,2023.22,,,,,,,2026-02-13T23:15:14.957835,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,199,,SOLUSDT,buy,,,82.381,,,,,,,2026-02-13T23:15:15.189276,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,200,,SUIUSDT,buy,,,0.9496,,,,,,,2026-02-13T23:15:15.423470,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,201,,XRPUSDT,buy,,,1.3963,,,,,,,2026-02-13T23:15:15.645214,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,202,,ETHUSDT,buy,,,2016.4,,,,,,,2026-02-13T23:20:29.663982,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,203,,SOLUSDT,buy,,,82.148,,,,,,,2026-02-13T23:20:29.898196,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,204,,SUIUSDT,buy,,,0.943,,,,,,,2026-02-13T23:20:30.145102,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,205,,XRPUSDT,buy,,,1.3915,,,,,,,2026-02-13T23:20:30.369182,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,206,,ETHUSDT,buy,,,2023.33,,,,,,,2026-02-13T23:25:48.438225,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,207,,SOLUSDT,buy,,,82.487,,,,,,,2026-02-13T23:25:48.662322,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,208,,SUIUSDT,buy,,,0.9451,,,,,,,2026-02-13T23:25:48.929266,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,209,,XRPUSDT,buy,,,1.4,,,,,,,2026-02-13T23:25:49.163252,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,210,,ETHUSDT,buy,,,2025.37,,,,,,,2026-02-13T23:25:59.741152,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,211,,SOLUSDT,buy,,,82.485,,,,,,,2026-02-13T23:25:59.964444,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,212,,SUIUSDT,buy,,,0.9451,,,,,,,2026-02-13T23:26:00.199708,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,213,,XRPUSDT,buy,,,1.3999,,,,,,,2026-02-13T23:26:00.447154,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,214,,ETHUSDT,buy,,,2039.08,,,,,,,2026-02-13T23:31:50.431498,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,215,,SOLUSDT,buy,,,83.823,,,,,,,2026-02-13T23:31:50.689013,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,216,,SUIUSDT,buy,,,0.9562,,,,,,,2026-02-13T23:31:50.937040,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,217,,XRPUSDT,buy,,,1.4078,,,,,,,2026-02-13T23:31:51.241106,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,218,,ETHUSDT,buy,,,2047.98,,,,,,,2026-02-13T23:37:06.908348,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,219,,ETHUSDT,buy,,,2028.9,,,,,,,2026-02-13T23:54:45.354940,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,220,,SOLUSDT,buy,,,83.002,,,,,,,2026-02-13T23:54:45.596539,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,221,,SUIUSDT,buy,,,0.9466,,,,,,,2026-02-13T23:54:45.872076,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,222,,XRPUSDT,buy,,,1.401,,,,,,,2026-02-13T23:54:46.107247,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,223,,ETHUSDT,buy,,,2033.55,,,,,,,2026-02-13T23:59:58.757658,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,224,,SOLUSDT,buy,,,83.154,,,,,,,2026-02-13T23:59:58.977044,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,225,,SUIUSDT,buy,,,0.9522,,,,,,,2026-02-13T23:59:59.213273,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,226,,XRPUSDT,buy,,,1.4039,,,,,,,2026-02-13T23:59:59.443958,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,227,,ETHUSDT,buy,,,2038.03,,,,,,,2026-02-14T00:05:15.455952,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,228,,SOLUSDT,buy,,,83.197,,,,,,,2026-02-14T00:05:15.758111,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,229,,SUIUSDT,buy,,,0.9534,,,,,,,2026-02-14T00:05:16.047177,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,230,,XRPUSDT,buy,,,1.4021,,,,,,,2026-02-14T00:05:16.286145,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,231,,ETHUSDT,buy,,,2050.8,,,,,,,2026-02-14T00:11:36.832538,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,232,,SOLUSDT,buy,,,83.657,,,,,,,2026-02-14T00:11:37.122479,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,233,,SUIUSDT,buy,,,0.9673,,,,,,,2026-02-14T00:11:37.356202,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,234,,XRPUSDT,buy,,,1.414,,,,,,,2026-02-14T00:11:37.578250,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,235,,ETHUSDT,buy,,,2047.7,,,,,,,2026-02-14T00:16:50.932306,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,236,,SOLUSDT,buy,,,83.628,,,,,,,2026-02-14T00:16:51.274917,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,237,,SUIUSDT,buy,,,0.9675,,,,,,,2026-02-14T00:16:51.662296,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,238,,XRPUSDT,buy,,,1.414,,,,,,,2026-02-14T00:16:52.090888,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,239,,SOLUSDT,buy,,,83.646,,,,,,,2026-02-14T00:17:02.882074,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,240,,SUIUSDT,buy,,,0.9679,,,,,,,2026-02-14T00:17:03.175501,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,241,,XRPUSDT,buy,,,1.4142,,,,,,,2026-02-14T00:17:03.411809,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,242,,ETHUSDT,buy,,,2046.66,,,,,,,2026-02-14T00:22:16.484904,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,243,,SOLUSDT,buy,,,83.504,,,,,,,2026-02-14T00:22:16.706531,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,244,,ETHUSDT,buy,,,2050.41,,,,,,,2026-02-14T00:27:29.379302,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,245,,SOLUSDT,buy,,,83.807,,,,,,,2026-02-14T00:27:29.605353,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,246,,ETHUSDT,buy,,,2063.84,,,,,,,2026-02-14T00:32:43.604547,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,247,,ETHUSDT,buy,,,2064.52,,,,,,,2026-02-14T00:32:54.758153,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,248,,ETHUSDT,buy,,,2065.93,,,,,,,2026-02-14T00:33:05.906154,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,249,,ETHUSDT,buy,,,2057.2,,,,,,,2026-02-14T01:04:00.121841,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,250,,ETHUSDT,buy,,,2056.31,,,,,,,2026-02-14T01:04:08.995548,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,251,,BTCUSDT,buy,,,70100.1,,,,,,,2026-02-14T19:28:08.154724,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,252,,BTCUSDT,buy,,,70103.8,,,,,,,2026-02-14T19:28:12.907676,,,bullish,Trading Session (All Day),False,
+paper_event,strategy_archives\20260215T050408_history_reset\paper_trades.jsonl,253,,BTCUSDT,buy,,,70103.7,,,,,,,2026-02-14T19:28:14.029713,,,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,1,,BTCUSDT,buy,,,70184.3,,,,,,,2026-02-15T05:06:32.338747,,pending_stop,bullish,Trading Session (All Day),False,70239.169
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,2,,ETHUSDT,buy,,,2095.43,,,,,,,2026-02-15T05:06:32.547675,,pending_stop,bullish,Trading Session (All Day),False,2098.4863899999996
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,3,,SOLUSDT,buy,,,88.284,,,,,,,2026-02-15T05:06:32.745212,,pending_stop,bullish,Trading Session (All Day),False,88.369281
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,4,,SUIUSDT,buy,,,1.0361,,,,,,,2026-02-15T05:06:32.943146,,pending_stop,bullish,Trading Session (All Day),False,1.0386376
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,5,,XRPUSDT,buy,,,1.4998,,,,,,,2026-02-15T05:06:33.145059,,pending_stop,bullish,Trading Session (All Day),False,1.5011997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,6,,SOLUSDT,buy,,,88.376,,,,,,,2026-02-15T05:06:43.749601,,pending_stop,bullish,Trading Session (All Day),False,88.467379
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,7,,SUIUSDT,buy,,,1.0382,,,,,,,2026-02-15T05:06:43.939787,,pending_stop,bullish,Trading Session (All Day),False,1.0397386999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,8,,XRPUSDT,buy,,,1.5006,,,,,,,2026-02-15T05:06:44.159651,,pending_stop,bullish,Trading Session (All Day),False,1.5029013999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,9,,BTCUSDT,buy,,,70136.4,,,,,,,2026-02-15T05:12:03.888316,,pending_stop,bullish,Trading Session (All Day),False,70242.67249999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,10,,ETHUSDT,buy,,,2093.09,,,,,,,2026-02-15T05:12:04.093155,,pending_stop,bullish,Trading Session (All Day),False,2097.0149199999996
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,11,,SOLUSDT,buy,,,88.092,,,,,,,2026-02-15T05:12:15.333515,,pending_stop,bullish,Trading Session (All Day),False,88.35126299999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,12,,SUIUSDT,buy,,,1.0335,,,,,,,2026-02-15T05:12:15.542278,,pending_stop,bullish,Trading Session (All Day),False,1.0394383999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,13,,XRPUSDT,buy,,,1.4986,,,,,,,2026-02-15T05:12:15.745499,,pending_stop,bullish,Trading Session (All Day),False,1.5033017999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,14,,BTCUSDT,buy,,,70169.1,,,,,,,2026-02-15T05:17:35.228184,,pending_stop,bullish,Trading Session (All Day),False,70296.226
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,15,,ETHUSDT,buy,,,2095.47,,,,,,,2026-02-15T05:17:35.427075,,pending_stop,bullish,Trading Session (All Day),False,2098.0859899999996
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,16,,SOLUSDT,buy,,,88.175,,,,,,,2026-02-15T05:17:46.724253,,pending_stop,bullish,Trading Session (All Day),False,88.33824999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,17,,SUIUSDT,buy,,,1.0342,,,,,,,2026-02-15T05:17:46.934782,,pending_stop,bullish,Trading Session (All Day),False,1.0368358
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,18,,XRPUSDT,buy,,,1.5001,,,,,,,2026-02-15T05:17:47.152598,,pending_stop,bullish,Trading Session (All Day),False,1.5021005999999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,19,,XRPUSDT,buy,,,1.5025,,,,,,,2026-02-15T05:20:00.659596,,pending_stop,bullish,Trading Session (All Day),False,1.5043027999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,20,,BTCUSDT,buy,,,70069.4,,,,,,,2026-02-15T05:23:08.412702,,pending_stop,bullish,Trading Session (All Day),False,70258.8887
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,21,,ETHUSDT,buy,,,2088.21,,,,,,,2026-02-15T05:23:08.626674,,pending_stop,bullish,Trading Session (All Day),False,2095.7936999999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,22,,SOLUSDT,buy,,,87.96,,,,,,,2026-02-15T05:23:19.886148,,pending_stop,bullish,Trading Session (All Day),False,88.32623799999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,23,,SUIUSDT,buy,,,1.0314,,,,,,,2026-02-15T05:23:20.108704,,pending_stop,bullish,Trading Session (All Day),False,1.0371361
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,24,,XRPUSDT,buy,,,1.495,,,,,,,2026-02-15T05:25:32.826806,,pending_stop,bullish,Trading Session (All Day),False,1.4976961999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,25,,BTCUSDT,buy,,,70007.9,,,,,,,2026-02-15T05:28:40.372078,,pending_stop,bullish,Trading Session (All Day),False,70081.91189999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,26,,ETHUSDT,buy,,,2084.11,,,,,,,2026-02-15T05:28:40.580291,,pending_stop,bullish,Trading Session (All Day),False,2087.0749899999996
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,27,,SOLUSDT,buy,,,87.738,,,,,,,2026-02-15T05:28:51.804002,,pending_stop,bullish,Trading Session (All Day),False,87.92283499999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,28,,SUIUSDT,buy,,,1.0271,,,,,,,2026-02-15T05:28:52.000958,,pending_stop,bullish,Trading Session (All Day),False,1.0309298999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,29,,XRPUSDT,buy,,,1.494,,,,,,,2026-02-15T05:31:05.800477,,pending_stop,bullish,Trading Session (All Day),False,1.4958943999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,30,,BTCUSDT,buy,,,69925.1,,,,,,,2026-02-15T05:34:13.447045,,pending_stop,bullish,Trading Session (All Day),False,70053.88389999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,31,,ETHUSDT,buy,,,2082.21,,,,,,,2026-02-15T05:34:13.652988,,pending_stop,bullish,Trading Session (All Day),False,2086.19411
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,32,,SOLUSDT,buy,,,87.662,,,,,,,2026-02-15T05:34:24.882805,,pending_stop,bullish,Trading Session (All Day),False,87.85776999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,33,,BTCUSDT,buy,,,69717.5,,,,,,,2026-02-15T05:39:45.663537,,pending_stop,bullish,Trading Session (All Day),False,69975.4055
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,34,,ETHUSDT,buy,,,2080.51,,,,,,,2026-02-15T05:39:45.865566,,pending_stop,bullish,Trading Session (All Day),False,2083.9919099999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,35,,SOLUSDT,buy,,,87.391,,,,,,,2026-02-15T05:39:57.080074,,pending_stop,bullish,Trading Session (All Day),False,87.733646
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,36,,BTCUSDT,buy,,,69839.0,,,,,,,2026-02-15T05:45:18.473508,,pending_stop,bullish,Trading Session (All Day),False,69924.35449999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,37,,ETHUSDT,buy,,,2083.64,,,,,,,2026-02-15T05:45:18.732215,,pending_stop,bullish,Trading Session (All Day),False,2085.93385
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,38,,SOLUSDT,buy,,,87.675,,,,,,,2026-02-15T05:45:29.982576,,pending_stop,bullish,Trading Session (All Day),False,87.77969199999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,39,,BTCUSDT,buy,,,69786.8,,,,,,,2026-02-15T05:50:50.880005,,pending_stop,bullish,Trading Session (All Day),False,69892.22239999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,40,,ETHUSDT,buy,,,2081.71,,,,,,,2026-02-15T05:50:51.090070,,pending_stop,bullish,Trading Session (All Day),False,2085.0529699999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,41,,SOLUSDT,buy,,,87.653,,,,,,,2026-02-15T05:51:02.407709,,pending_stop,bullish,Trading Session (All Day),False,87.80771999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,42,,SOLUSDT,buy,,,87.825,,,,,,,2026-02-15T05:53:59.343437,,pending_stop,bullish,Trading Session (All Day),False,87.879792
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,43,,ETHUSDT,buy,,,2084.95,,,,,,,2026-02-15T05:54:10.185947,,pending_stop,bullish,Trading Session (All Day),False,2088.27619
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,44,,BTCUSDT,buy,,,69881.6,,,,,,,2026-02-15T05:54:54.158564,,pending_stop,bullish,Trading Session (All Day),False,69965.19529999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,45,,ETHUSDT,buy,,,2084.93,,,,,,,2026-02-15T05:59:43.172851,,pending_stop,bullish,Trading Session (All Day),False,2087.77569
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,46,,SOLUSDT,buy,,,89.878,,,,,,,2026-02-15T13:53:46.665416,,pending_stop,bullish,Trading Session (All Day),False,90.08999999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,47,,XRPUSDT,sell,,,1.5848,,,,,,,2026-02-15T13:53:47.121416,,pending_stop,bearish,Trading Session (All Day),False,1.5777207
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,48,,SOLUSDT,buy,,,89.612,,,,,,,2026-02-15T13:59:21.417855,,pending_stop,bullish,Trading Session (All Day),False,89.88279299999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,49,,XRPUSDT,sell,,,1.5821,,,,,,,2026-02-15T13:59:21.866941,,pending_stop,bearish,Trading Session (All Day),False,1.5795189
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,50,,XRPUSDT,sell,,,1.5808,,,,,,,2026-02-15T14:00:40.426264,,pending_stop,bearish,Trading Session (All Day),False,1.5778206
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,51,,XRPUSDT,sell,,,1.5767,,,,,,,2026-02-15T14:01:13.954252,,pending_stop,bearish,Trading Session (All Day),False,1.5743241000000001
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,52,,SOLUSDT,buy,,,89.509,,,,,,,2026-02-15T14:04:56.309245,,pending_stop,bullish,Trading Session (All Day),False,89.801712
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,53,,XRPUSDT,sell,,,1.5784,,,,,,,2026-02-15T14:06:48.392712,,pending_stop,bearish,Trading Session (All Day),False,1.5742242000000002
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,54,,SOLUSDT,buy,,,89.802,,,,,,,2026-02-15T14:07:56.083552,,pending_stop,bullish,Trading Session (All Day),False,89.90681699999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,55,,XRPUSDT,sell,,,1.5736,,,,,,,2026-02-15T14:10:11.013028,,pending_stop,bearish,Trading Session (All Day),False,1.571427
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,56,,SOLUSDT,buy,,,89.402,,,,,,,2026-02-15T14:13:32.134889,,pending_stop,bullish,Trading Session (All Day),False,89.788699
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,57,,XRPUSDT,sell,,,1.5724,,,,,,,2026-02-15T14:14:06.037984,,pending_stop,bearish,Trading Session (All Day),False,1.5698286
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,58,,SOLUSDT,buy,,,89.655,,,,,,,2026-02-15T14:19:07.877024,,pending_stop,bullish,Trading Session (All Day),False,89.794705
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,59,,SOLUSDT,buy,,,89.757,,,,,,,2026-02-15T14:23:25.533692,,pending_stop,bullish,Trading Session (All Day),False,89.97388399999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,60,,SUIUSDT,buy,,,1.0279,,,,,,,2026-02-15T14:47:51.245184,,pending_stop,bullish,Trading Session (All Day),False,1.0319308999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,61,,SUIUSDT,buy,,,1.0285,,,,,,,2026-02-15T15:01:13.804615,,pending_stop,bullish,Trading Session (All Day),False,1.0295284999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,62,,SUIUSDT,buy,,,1.033,,,,,,,2026-02-15T15:11:15.216002,,pending_stop,bullish,Trading Session (All Day),False,1.0340329999999998
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,63,,BTCUSDT,buy,,,70719.8,,,,,,,2026-02-15T15:23:32.067652,,pending_stop,bullish,Trading Session (All Day),False,70917.847
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,64,,BTCUSDT,buy,,,70611.5,,,,,,,2026-02-15T15:29:06.441717,,pending_stop,bullish,Trading Session (All Day),False,70725.2546
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,65,,BTCUSDT,buy,,,70761.9,,,,,,,2026-02-15T15:33:56.479699,,pending_stop,bullish,Trading Session (All Day),False,70839.8691
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,66,,BTCUSDT,buy,,,70727.7,,,,,,,2026-02-15T15:43:25.370308,,pending_stop,bullish,Trading Session (All Day),False,70879.50869999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,67,,BTCUSDT,buy,,,70700.8,,,,,,,2026-02-15T15:50:41.838073,,pending_stop,bullish,Trading Session (All Day),False,70779.40869999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,68,,BTCUSDT,buy,,,70776.1,,,,,,,2026-02-15T16:00:46.835792,,pending_stop,bullish,Trading Session (All Day),False,70870.79999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,69,,SOLUSDT,buy,,,90.596,,,,,,,2026-02-15T16:12:31.446315,,pending_stop,bullish,Trading Session (All Day),False,91.08299199999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,70,,SOLUSDT,buy,,,90.76,,,,,,,2026-02-15T16:18:05.857724,,pending_stop,bullish,Trading Session (All Day),False,90.883793
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,71,,SOLUSDT,buy,,,90.696,,,,,,,2026-02-15T16:23:39.900405,,pending_stop,bullish,Trading Session (All Day),False,90.97988899999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,72,,SOLUSDT,buy,,,90.1,,,,,,,2026-02-15T16:29:13.525423,,pending_stop,bullish,Trading Session (All Day),False,90.80571499999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,73,,ETHUSDT,sell,,,2073.7,,,,,,,2026-02-15T17:35:50.002915,,pending_stop,bearish,Trading Session (All Day),False,2071.37655
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,74,,XRPUSDT,buy,,,1.6203,,,,,,,2026-02-15T17:35:50.672732,,pending_stop,bullish,Trading Session (All Day),False,1.6228211999999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,75,,ETHUSDT,sell,,,2070.66,,,,,,,2026-02-15T17:37:53.110571,,pending_stop,bearish,Trading Session (All Day),False,2068.40952
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,76,,ETHUSDT,sell,,,2068.8,,,,,,,2026-02-15T17:38:26.613988,,pending_stop,bearish,Trading Session (All Day),False,2066.1317999999997
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,77,,XRPUSDT,buy,,,1.6098,,,,,,,2026-02-15T17:41:26.330588,,pending_stop,bullish,Trading Session (All Day),False,1.6146129999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,78,,ETHUSDT,sell,,,2070.02,,,,,,,2026-02-15T17:44:02.037450,,pending_stop,bearish,Trading Session (All Day),False,2064.933
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,79,,ETHUSDT,sell,,,2069.85,,,,,,,2026-02-15T17:49:38.356637,,pending_stop,bearish,Trading Session (All Day),False,2066.96097
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,80,,ETHUSDT,sell,,,2063.1,,,,,,,2026-02-15T19:13:22.862360,,pending_stop,bearish,Trading Session (All Day),False,2060.76717
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,81,,ETHUSDT,sell,,,2065.82,,,,,,,2026-02-15T19:18:57.290386,,pending_stop,bearish,Trading Session (All Day),False,2060.7372
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,82,,ETHUSDT,sell,,,2061.04,,,,,,,2026-02-15T19:24:31.036675,,pending_stop,bearish,Trading Session (All Day),False,2058.97896
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,83,,ETHUSDT,sell,,,2059.27,,,,,,,2026-02-15T19:26:33.829463,,pending_stop,bearish,Trading Session (All Day),False,2056.88106
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,84,,ETHUSDT,sell,,,2061.31,,,,,,,2026-02-15T19:32:08.181535,,pending_stop,bearish,Trading Session (All Day),False,2058.16977
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,85,,ETHUSDT,sell,,,2058.12,,,,,,,2026-02-15T19:37:42.467558,,pending_stop,bearish,Trading Session (All Day),False,2055.22272
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,86,,ETHUSDT,sell,,,2060.27,,,,,,,2026-02-15T19:43:23.051272,,pending_stop,bearish,Trading Session (All Day),False,2058.19974
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,87,,ETHUSDT,sell,,,2061.92,,,,,,,2026-02-15T19:50:07.879025,,pending_stop,bearish,Trading Session (All Day),False,2059.7781600000003
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,88,,SUIUSDT,sell,,,1.0081,,,,,,,2026-02-15T19:50:08.363520,,pending_stop,bearish,Trading Session (All Day),False,1.0070919
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,89,,SUIUSDT,sell,,,1.007,,,,,,,2026-02-15T19:51:37.742545,,pending_stop,bearish,Trading Session (All Day),False,1.005993
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,90,,SUIUSDT,sell,,,1.0061,,,,,,,2026-02-15T19:52:00.049186,,pending_stop,bearish,Trading Session (All Day),False,1.0050939
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,91,,ETHUSDT,sell,,,2059.65,,,,,,,2026-02-15T19:52:03.428575,,pending_stop,bearish,Trading Session (All Day),False,2057.59035
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,92,,SUIUSDT,sell,,,1.0062,,,,,,,2026-02-15T19:52:04.042250,,pending_stop,bearish,Trading Session (All Day),False,1.0045944
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,93,,ETHUSDT,sell,,,2059.85,,,,,,,2026-02-15T19:52:10.787022,,pending_stop,bearish,Trading Session (All Day),False,2057.59035
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,94,,SOLUSDT,sell,,,89.016,,,,,,,2026-02-15T19:53:51.429565,,pending_stop,bearish,Trading Session (All Day),False,88.837074
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,95,,SOLUSDT,sell,,,88.993,,,,,,,2026-02-15T19:53:55.387241,,pending_stop,bearish,Trading Session (All Day),False,88.837074
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,96,,ETHUSDT,sell,,,2060.32,,,,,,,2026-02-15T19:57:38.763256,,pending_stop,bearish,Trading Session (All Day),False,2057.23071
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,97,,ETHUSDT,sell,,,2060.39,,,,,,,2026-02-15T19:57:45.745336,,pending_stop,bearish,Trading Session (All Day),False,2057.23071
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,98,,SOLUSDT,sell,,,89.068,,,,,,,2026-02-15T19:59:26.450305,,pending_stop,bearish,Trading Session (All Day),False,88.860051
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,99,,SOLUSDT,sell,,,89.061,,,,,,,2026-02-15T19:59:30.558924,,pending_stop,bearish,Trading Session (All Day),False,88.860051
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,100,,SOLUSDT,sell,,,89.062,,,,,,,2026-02-15T20:05:51.531898,,pending_stop,bearish,Trading Session (All Day),False,88.972938
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,101,,SOLUSDT,sell,,,88.969,,,,,,,2026-02-15T20:05:57.626093,,pending_stop,bearish,Trading Session (All Day),False,88.88003099999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,102,,SOLUSDT,sell,,,88.965,,,,,,,2026-02-15T20:06:02.808000,,pending_stop,bearish,Trading Session (All Day),False,88.876035
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,103,,BTCUSDT,sell,,,69075.2,,,,,,,2026-02-15T22:48:47.634899,,pending_stop,bearish,Trading Session (All Day),False,69000.03090000001
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,104,,SOLUSDT,sell,,,87.296,,,,,,,2026-02-15T22:48:48.067192,,pending_stop,bearish,Trading Session (All Day),False,87.205707
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,105,,SUIUSDT,sell,,,0.9863,,,,,,,2026-02-15T22:48:48.299661,,pending_stop,bearish,Trading Session (All Day),False,0.983016
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,106,,XRPUSDT,sell,,,1.5351,,,,,,,2026-02-15T22:48:48.537654,,pending_stop,bearish,Trading Session (All Day),False,1.5273710999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,107,,BTCUSDT,sell,,,69066.3,,,,,,,2026-02-15T22:54:23.670482,,pending_stop,bearish,Trading Session (All Day),False,68955.3756
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,108,,SOLUSDT,sell,,,87.308,,,,,,,2026-02-15T22:54:24.170205,,pending_stop,bearish,Trading Session (All Day),False,87.141771
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,109,,SUIUSDT,sell,,,0.9861,,,,,,,2026-02-15T22:54:24.422811,,pending_stop,bearish,Trading Session (All Day),False,0.9839151
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,110,,XRPUSDT,sell,,,1.532,,,,,,,2026-02-15T22:54:24.664541,,pending_stop,bearish,Trading Session (All Day),False,1.5289694999999999
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,111,,BTCUSDT,sell,,,69115.1,,,,,,,2026-02-15T22:59:55.440415,,pending_stop,bearish,Trading Session (All Day),False,69006.52440000001
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,112,,SOLUSDT,sell,,,87.296,,,,,,,2026-02-15T22:59:55.897067,,pending_stop,bearish,Trading Session (All Day),False,87.141771
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,113,,SUIUSDT,sell,,,0.9865,,,,,,,2026-02-15T22:59:56.121773,,pending_stop,bearish,Trading Session (All Day),False,0.9849141
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,114,,BTCUSDT,sell,,,69142.8,,,,,,,2026-02-15T22:59:59.165550,,pending_stop,bearish,Trading Session (All Day),False,69006.52440000001
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,115,,SOLUSDT,sell,,,87.314,,,,,,,2026-02-15T22:59:59.802117,,pending_stop,bearish,Trading Session (All Day),False,87.141771
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,116,,SUIUSDT,sell,,,0.9868,,,,,,,2026-02-15T23:00:00.026331,,pending_stop,bearish,Trading Session (All Day),False,0.9849141
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,117,,XRPUSDT,sell,,,1.5318,,,,,,,2026-02-15T23:00:00.252044,,pending_stop,bearish,Trading Session (All Day),False,1.530468
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,118,,ETHUSDT,sell,,,2008.77,,,,,,,2026-02-15T23:00:06.894667,,pending_stop,bearish,Trading Session (All Day),False,2006.4915
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,119,,XRPUSDT,sell,,,1.5319,,,,,,,2026-02-15T23:00:07.603814,,pending_stop,bearish,Trading Session (All Day),False,1.5293691
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,120,,ETHUSDT,sell,,,2008.59,,,,,,,2026-02-15T23:00:10.723979,,pending_stop,bearish,Trading Session (All Day),False,2006.4915
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,121,,BTCUSDT,sell,,,69088.7,,,,,,,2026-02-15T23:05:32.578365,,pending_stop,bearish,Trading Session (All Day),False,69017.7132
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,122,,SOLUSDT,sell,,,87.226,,,,,,,2026-02-15T23:05:33.042005,,pending_stop,bearish,Trading Session (All Day),False,87.138774
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,123,,SUIUSDT,sell,,,0.9868,,,,,,,2026-02-15T23:05:33.253936,,pending_stop,bearish,Trading Session (All Day),False,0.9851139
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,124,,BTCUSDT,sell,,,69084.7,,,,,,,2026-02-15T23:05:36.247006,,pending_stop,bearish,Trading Session (All Day),False,69017.7132
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,125,,SOLUSDT,sell,,,87.228,,,,,,,2026-02-15T23:05:36.764946,,pending_stop,bearish,Trading Session (All Day),False,87.138774
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,126,,SUIUSDT,sell,,,0.9868,,,,,,,2026-02-15T23:05:36.987362,,pending_stop,bearish,Trading Session (All Day),False,0.9851139
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,127,,XRPUSDT,sell,,,1.5316,,,,,,,2026-02-15T23:05:44.650179,,pending_stop,bearish,Trading Session (All Day),False,1.5290694
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,128,,BTCUSDT,sell,,,69203.1,,,,,,,2026-02-15T23:11:11.589280,,pending_stop,bearish,Trading Session (All Day),False,69086.3445
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,129,,SOLUSDT,sell,,,87.575,,,,,,,2026-02-15T23:11:12.024864,,pending_stop,bearish,Trading Session (All Day),False,87.417495
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,130,,SUIUSDT,sell,,,0.9912,,,,,,,2026-02-15T23:11:12.312832,,pending_stop,bearish,Trading Session (All Day),False,0.9902088
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,131,,BTCUSDT,sell,,,69203.2,,,,,,,2026-02-15T23:11:17.043906,,pending_stop,bearish,Trading Session (All Day),False,69086.3445
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,132,,SOLUSDT,sell,,,87.586,,,,,,,2026-02-15T23:11:17.684714,,pending_stop,bearish,Trading Session (All Day),False,87.417495
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,133,,SUIUSDT,sell,,,0.9912,,,,,,,2026-02-15T23:11:18.042754,,pending_stop,bearish,Trading Session (All Day),False,0.9902088
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,134,,XRPUSDT,sell,,,1.5424,,,,,,,2026-02-15T23:11:24.383869,,pending_stop,bearish,Trading Session (All Day),False,1.5387597
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,135,,BTCUSDT,sell,,,68963.3,,,,,,,2026-02-15T23:26:57.741442,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,136,,SOLUSDT,sell,,,87.227,,,,,,,2026-02-15T23:26:58.193064,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,137,,SUIUSDT,sell,,,0.9895,,,,,,,2026-02-15T23:26:58.411480,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,138,,XRPUSDT,sell,,,1.5287,,,,,,,2026-02-15T23:26:58.629775,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,139,,ETHUSDT,sell,,,2003.16,,,,,,,2026-02-15T23:30:07.643942,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,140,,XRPUSDT,sell,,,1.4912,,,,,,,2026-02-16T02:11:03.841821,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,141,,BTCUSDT,sell,,,68666.2,,,,,,,2026-02-16T02:15:07.329875,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,142,,ETHUSDT,sell,,,1973.97,,,,,,,2026-02-16T02:15:07.550629,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,143,,SUIUSDT,sell,,,0.9722,,,,,,,2026-02-16T02:15:07.991006,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,144,,SOLUSDT,sell,,,85.839,,,,,,,2026-02-16T05:00:01.891987,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,145,,SOLUSDT,sell,,,85.839,,,,,,,2026-02-16T05:00:06.988579,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,146,,XRPUSDT,buy,,,1.4991,,,,,,,2026-02-16T20:38:49.566928,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,147,,XRPUSDT,buy,,,1.4867,,,,,,,2026-02-16T21:40:44.166887,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,148,,XRPUSDT,buy,,,1.4878,,,,,,,2026-02-16T21:40:55.346361,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,149,,SUIUSDT,buy,,,0.9701,,,,,,,2026-02-16T21:46:07.787596,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,150,,XRPUSDT,buy,,,1.49,,,,,,,2026-02-16T21:46:08.011223,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,151,,XRPUSDT,buy,,,1.4831,,,,,,,2026-02-16T21:53:36.751432,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,152,,XRPUSDT,buy,,,1.4822,,,,,,,2026-02-16T21:53:47.853238,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,153,,XRPUSDT,buy,,,1.4832,,,,,,,2026-02-16T21:53:58.973850,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,154,,XRPUSDT,buy,,,1.4839,,,,,,,2026-02-16T21:54:10.107049,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,155,,XRPUSDT,buy,,,1.4852,,,,,,,2026-02-16T21:54:21.227735,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,156,,XRPUSDT,buy,,,1.4849,,,,,,,2026-02-16T21:54:32.336176,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,157,,XRPUSDT,buy,,,1.4844,,,,,,,2026-02-16T21:54:43.436459,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,158,,XRPUSDT,buy,,,1.482,,,,,,,2026-02-16T21:55:16.884598,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,159,,XRPUSDT,buy,,,1.4825,,,,,,,2026-02-16T21:55:39.290282,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,160,,XRPUSDT,buy,,,1.4837,,,,,,,2026-02-16T21:55:50.434079,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,161,,XRPUSDT,buy,,,1.4843,,,,,,,2026-02-16T21:56:01.547479,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,162,,XRPUSDT,buy,,,1.4855,,,,,,,2026-02-16T21:56:12.684031,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,163,,XRPUSDT,buy,,,1.4849,,,,,,,2026-02-16T21:56:23.796241,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,164,,XRPUSDT,buy,,,1.4845,,,,,,,2026-02-16T21:56:34.905274,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,165,,XRPUSDT,buy,,,1.4845,,,,,,,2026-02-16T21:56:46.043242,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,166,,XRPUSDT,buy,,,1.4855,,,,,,,2026-02-16T21:56:57.186613,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,167,,XRPUSDT,buy,,,1.4853,,,,,,,2026-02-16T21:57:08.314063,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,168,,XRPUSDT,buy,,,1.4855,,,,,,,2026-02-16T21:57:19.440599,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,169,,XRPUSDT,buy,,,1.4853,,,,,,,2026-02-16T21:57:30.929176,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,170,,XRPUSDT,buy,,,1.4874,,,,,,,2026-02-16T21:57:42.061509,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,171,,XRPUSDT,buy,,,1.4883,,,,,,,2026-02-16T21:57:53.206209,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,172,,XRPUSDT,buy,,,1.484,,,,,,,2026-02-16T22:02:10.841610,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,173,,XRPUSDT,buy,,,1.4843,,,,,,,2026-02-16T22:02:22.050569,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,174,,XRPUSDT,buy,,,1.4853,,,,,,,2026-02-16T22:02:33.431839,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,175,,XRPUSDT,buy,,,1.487,,,,,,,2026-02-16T22:02:44.818039,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,176,,XRPUSDT,buy,,,1.4858,,,,,,,2026-02-16T22:02:56.071134,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,177,,XRPUSDT,buy,,,1.4872,,,,,,,2026-02-16T22:03:07.620422,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,178,,XRPUSDT,buy,,,1.4846,,,,,,,2026-02-16T22:03:41.023192,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,179,,XRPUSDT,buy,,,1.4848,,,,,,,2026-02-16T22:03:52.178150,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,180,,XRPUSDT,buy,,,1.4849,,,,,,,2026-02-16T22:04:03.549964,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,181,,XRPUSDT,buy,,,1.4845,,,,,,,2026-02-16T22:04:14.670011,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,182,,XRPUSDT,buy,,,1.4846,,,,,,,2026-02-16T22:04:25.949996,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,183,,XRPUSDT,buy,,,1.4851,,,,,,,2026-02-16T22:04:37.163314,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,184,,XRPUSDT,buy,,,1.4865,,,,,,,2026-02-16T22:04:48.347105,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,185,,XRPUSDT,buy,,,1.4889,,,,,,,2026-02-16T22:04:59.790145,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,186,,XRPUSDT,buy,,,1.4939,,,,,,,2026-02-16T22:05:33.418275,,market_exec,bullish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,187,,BTCUSDT,sell,,,68451.1,,,,,,,2026-02-16T22:45:10.402140,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,188,,SOLUSDT,sell,,,83.839,,,,,,,2026-02-16T23:15:05.513053,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,189,,ETHUSDT,sell,,,1964.21,,,,,,,2026-02-16T23:30:12.435689,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,190,,BTCUSDT,sell,,,67756.4,,,,,,,2026-02-16T23:31:31.368688,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,191,,SOLUSDT,sell,,,82.55,,,,,,,2026-02-16T23:35:06.915184,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,192,,ETHUSDT,sell,,,1950.2,,,,,,,2026-02-16T23:51:06.919722,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,193,,SUIUSDT,sell,,,0.9591,,,,,,,2026-02-17T00:00:03.746236,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,194,,XRPUSDT,sell,,,1.4738,,,,,,,2026-02-17T00:00:03.980181,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,195,,SUIUSDT,sell,,,0.9585,,,,,,,2026-02-17T00:00:07.706045,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,196,,XRPUSDT,sell,,,1.4729,,,,,,,2026-02-17T00:00:07.927852,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,197,,ETHUSDT,sell,,,1964.71,,,,,,,2026-02-17T00:05:09.052093,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,198,,SUIUSDT,sell,,,0.9682,,,,,,,2026-02-17T00:12:04.432093,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,199,,SUIUSDT,sell,,,0.9683,,,,,,,2026-02-17T00:12:10.781331,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,200,,SUIUSDT,sell,,,0.9652,,,,,,,2026-02-17T00:16:32.420912,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,201,,SUIUSDT,sell,,,0.9652,,,,,,,2026-02-17T00:16:38.535078,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,202,,SUIUSDT,sell,,,0.9588,,,,,,,2026-02-17T00:39:24.107001,,,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,203,,SUIUSDT,sell,,,0.9588,,,,,,,2026-02-17T00:39:29.485113,,market_exec,bearish,Trading Session (All Day),False,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,204,,BTCUSDT,buy,,,68506.6,,,,,,,2026-02-17T11:52:36.385986,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,205,,ETHUSDT,buy,,,1988.94,,,,,,,2026-02-17T11:52:36.596634,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,206,,SOLUSDT,sell,,,86.439,,,,,,,2026-02-17T11:52:36.807025,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,207,,SUIUSDT,sell,,,0.9839,,,,,,,2026-02-17T11:52:37.015160,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,208,,SUIUSDT,sell,,,0.9832,,,,,,,2026-02-17T11:56:19.122602,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,209,,BTCUSDT,buy,,,68488.5,,,,,,,2026-02-17T12:01:49.836313,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,210,,ETHUSDT,buy,,,1985.7,,,,,,,2026-02-17T12:01:50.049251,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,211,,SOLUSDT,buy,,,86.334,,,,,,,2026-02-17T12:01:50.272189,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,212,,SUIUSDT,buy,,,0.9835,,,,,,,2026-02-17T12:01:50.476553,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,213,,XRPUSDT,sell,,,1.4816,,,,,,,2026-02-17T12:01:50.720926,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,214,,SOLUSDT,buy,,,86.315,,,,,,,2026-02-17T12:02:01.366471,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,215,,XRPUSDT,sell,,,1.4813,,,,,,,2026-02-17T12:02:01.808512,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,216,,SOLUSDT,buy,,,86.315,,,,,,,2026-02-17T12:02:12.470137,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,217,,SOLUSDT,buy,,,86.256,,,,,,,2026-02-17T12:02:23.603687,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,218,,SOLUSDT,buy,,,86.243,,,,,,,2026-02-17T12:02:34.700434,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,219,,SUIUSDT,buy,,,0.9815,,,,,,,2026-02-17T12:02:34.932825,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,220,,SOLUSDT,buy,,,86.236,,,,,,,2026-02-17T12:02:45.786647,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,221,,SUIUSDT,buy,,,0.9815,,,,,,,2026-02-17T12:02:45.998576,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,222,,SOLUSDT,buy,,,86.238,,,,,,,2026-02-17T12:02:56.887372,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,223,,SUIUSDT,buy,,,0.9818,,,,,,,2026-02-17T12:02:57.105871,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,224,,SOLUSDT,buy,,,86.287,,,,,,,2026-02-17T12:03:07.982559,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,225,,SOLUSDT,buy,,,86.312,,,,,,,2026-02-17T12:03:19.043963,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,226,,SOLUSDT,buy,,,86.312,,,,,,,2026-02-17T12:03:30.141373,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,227,,SOLUSDT,buy,,,86.305,,,,,,,2026-02-17T12:03:41.263136,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,228,,SOLUSDT,buy,,,86.305,,,,,,,2026-02-17T12:03:52.366029,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,229,,SOLUSDT,buy,,,86.28,,,,,,,2026-02-17T12:04:03.531779,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,230,,SOLUSDT,buy,,,86.293,,,,,,,2026-02-17T12:04:14.960059,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,231,,SOLUSDT,buy,,,86.283,,,,,,,2026-02-17T12:04:26.440408,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,232,,SOLUSDT,buy,,,86.285,,,,,,,2026-02-17T12:04:37.539120,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,233,,SOLUSDT,buy,,,86.27,,,,,,,2026-02-17T12:04:48.585920,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,234,,SOLUSDT,buy,,,86.256,,,,,,,2026-02-17T12:04:59.708920,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,235,,SOLUSDT,buy,,,86.257,,,,,,,2026-02-17T12:05:10.892593,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,236,,SOLUSDT,buy,,,86.257,,,,,,,2026-02-17T12:05:22.009941,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,237,,SOLUSDT,buy,,,86.244,,,,,,,2026-02-17T12:05:33.129851,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,238,,SOLUSDT,buy,,,86.251,,,,,,,2026-02-17T12:05:44.256482,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,239,,SOLUSDT,buy,,,86.239,,,,,,,2026-02-17T12:05:55.371728,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,240,,SOLUSDT,buy,,,86.264,,,,,,,2026-02-17T12:06:06.452845,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,241,,SOLUSDT,buy,,,86.222,,,,,,,2026-02-17T12:06:22.153092,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,242,,SUIUSDT,buy,,,0.9808,,,,,,,2026-02-17T12:07:40.030840,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,243,,XRPUSDT,buy,,,1.4773,,,,,,,2026-02-17T12:07:51.383403,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,244,,BTCUSDT,buy,,,68469.6,,,,,,,2026-02-17T12:16:54.813012,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,245,,ETHUSDT,buy,,,1983.84,,,,,,,2026-02-17T12:16:55.032771,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,246,,BTCUSDT,buy,,,68615.8,,,,,,,2026-02-17T12:20:37.437469,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,247,,ETHUSDT,buy,,,1990.32,,,,,,,2026-02-17T12:20:37.645653,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,248,,XRPUSDT,buy,,,1.48,,,,,,,2026-02-17T12:27:29.542020,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,249,,SOLUSDT,buy,,,86.331,,,,,,,2026-02-17T12:30:38.607147,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,250,,SUIUSDT,buy,,,0.9827,,,,,,,2026-02-17T12:31:34.664206,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,251,,BTCUSDT,buy,,,68295.8,,,,,,,2026-02-17T12:32:07.351979,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,252,,ETHUSDT,buy,,,1985.88,,,,,,,2026-02-17T12:35:38.895002,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,253,,XRPUSDT,buy,,,1.4812,,,,,,,2026-02-17T12:42:30.478551,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,254,,XRPUSDT,buy,,,1.4831,,,,,,,2026-02-17T12:45:28.037017,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,255,,SOLUSDT,buy,,,86.27,,,,,,,2026-02-17T12:45:38.684379,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,256,,XRPUSDT,buy,,,1.4831,,,,,,,2026-02-17T12:45:39.089698,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,257,,XRPUSDT,buy,,,1.483,,,,,,,2026-02-17T12:45:50.153041,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,258,,XRPUSDT,buy,,,1.4833,,,,,,,2026-02-17T12:46:23.333505,,REVERSAL,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,259,,SUIUSDT,buy,,,0.9831,,,,,,,2026-02-17T12:46:45.211696,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,260,,ETHUSDT,sell,,,1987.16,,,,,,,2026-02-17T12:55:49.214389,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,261,,SOLUSDT,buy,,,86.326,,,,,,,2026-02-17T13:00:38.727277,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,262,,XRPUSDT,buy,,,1.4835,,,,,,,2026-02-17T13:01:23.691618,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,263,,SUIUSDT,buy,,,0.982,,,,,,,2026-02-17T13:01:34.657810,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,264,,BTCUSDT,buy,,,68397.7,,,,,,,2026-02-17T13:08:40.752030,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,265,,ETHUSDT,buy,,,1987.26,,,,,,,2026-02-17T13:10:54.691839,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,266,,SOLUSDT,buy,,,86.108,,,,,,,2026-02-17T13:15:44.127511,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,267,,BTCUSDT,buy,,,68256.8,,,,,,,2026-02-17T13:16:28.145508,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,268,,XRPUSDT,buy,,,1.4787,,,,,,,2026-02-17T13:16:29.050722,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,269,,SUIUSDT,sell,,,0.9797,,,,,,,2026-02-17T13:16:39.943162,,TREND_FOLLOW,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,270,,SUIUSDT,buy,,,0.9792,,,,,,,2026-02-17T13:17:57.898344,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,271,,ETHUSDT,buy,,,1980.28,,,,,,,2026-02-17T13:19:37.990096,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,272,,SUIUSDT,buy,,,0.9786,,,,,,,2026-02-17T13:19:38.443528,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,273,,ETHUSDT,buy,,,1976.62,,,,,,,2026-02-17T13:19:49.175588,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,274,,SUIUSDT,buy,,,0.9766,,,,,,,2026-02-17T13:19:49.613359,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,275,,BTCUSDT,buy,,,68103.2,,,,,,,2026-02-17T13:20:44.439160,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,276,,SUIUSDT,buy,,,0.9717,,,,,,,2026-02-17T13:30:13.242185,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,277,,SOLUSDT,buy,,,85.888,,,,,,,2026-02-17T13:30:46.325393,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,278,,XRPUSDT,buy,,,1.4752,,,,,,,2026-02-17T13:31:31.145182,,SIDEWAYS,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,279,,ETHUSDT,buy,,,1967.62,,,,,,,2026-02-17T13:32:03.951732,,WICK_SCALP,,,,
+paper_event,runs\2026-02-12T15-43-57Z-train01\logs\paper_trades.jsonl,280,,SOLUSDT,buy,,,85.68,,,,,,,2026-02-17T13:32:04.165723,,WICK_SCALP,,,,

@@ -1,0 +1,6 @@
+# Market Regime Lab dependencies
+# Note: No external libraries needed!
+# All indicators (CHOP, ER, ADX) are implemented from scratch using pure math.
+# The HTTP server uses Python's built-in http.server module.
+# Only the existing project dependency (requests) is needed for BitgetClient.
+requests>=2.28.0

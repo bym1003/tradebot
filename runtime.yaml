@@ -1,0 +1,29 @@
+workspace_root: "D:/multAgent/workspace"
+
+allowed_paths:
+  - "D:/multAgent/workspace"
+  - "D:/multAgent/skill"
+  - "D:/multAgent/SOUL.md"
+  - "D:/multAgent/AGENT.md"
+
+denied_paths:
+  - "C:/Windows"
+  - "C:/Program Files"
+  - "C:/Users"
+  - "D:/"
+
+tools:
+  filesystem:
+    read: true
+    write: true
+  shell:
+    enabled: true
+    allowlist:
+      - "node"
+      - "npm"
+      - "pnpm"
+      - "python"
+      - "pip"
+      - "git"
+  network:
+    enabled: false
